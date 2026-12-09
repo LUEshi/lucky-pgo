@@ -1,770 +1,9 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T10:16:40.607Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T23:29:00.403Z",
   "source": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data",
   "data": {
     "events": [
-      {
-        "eventID": "twilight-wishes-2026",
-        "name": "Twilight Wishes",
-        "eventType": "event",
-        "heading": "Event",
-        "link": "https://leekduck.com/events/twilight-wishes-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": true,
-            "hasFieldResearchTasks": false,
-            "spawns": [
-              {
-                "name": "Clefairy",
-                "canBeShiny": false
-              },
-              {
-                "name": "Jigglypuff",
-                "canBeShiny": false
-              },
-              {
-                "name": "Staryu",
-                "canBeShiny": false
-              },
-              {
-                "name": "Chimecho",
-                "canBeShiny": false
-              },
-              {
-                "name": "Munna",
-                "canBeShiny": false
-              },
-              {
-                "name": "Elgyem",
-                "canBeShiny": false
-              },
-              {
-                "name": "Rockruff",
-                "canBeShiny": false
-              }
-            ],
-            "eventResearch": [
-              {
-                "task": "Catch 10 Pokémon",
-                "rewards": [
-                  {
-                    "name": "Electrike",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Flamigo",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Flower Crown Cottonee",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Greavard",
-                    "canBeShiny": true
-                  }
-                ]
-              },
-              {
-                "task": "Explore 1 km",
-                "rewards": [
-                  {
-                    "name": "Elgyem",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Staryu",
-                    "canBeShiny": true
-                  }
-                ]
-              },
-              {
-                "task": "Hatch an Egg",
-                "rewards": [
-                  {
-                    "name": "Maschiff",
-                    "canBeShiny": false
-                  }
-                ]
-              },
-              {
-                "task": "Spin a PokéStop you haven't visited before",
-                "rewards": [
-                  {
-                    "name": "×1",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "×10000",
-                    "canBeShiny": false
-                  }
-                ]
-              },
-              {
-                "task": "Use a Lure Module at a PokéStop",
-                "rewards": [
-                  {
-                    "name": "Applin",
-                    "canBeShiny": true
-                  }
-                ]
-              },
-              {
-                "task": "Mega Evolve a Pokémon",
-                "rewards": [
-                  {
-                    "name": "×25",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "×25",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "×25",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "×25",
-                    "canBeShiny": false
-                  }
-                ]
-              }
-            ]
-          },
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Sun Crown Pikachu",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Moon Crown Pikachu",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Day Scarf Espeon",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Night Scarf Umbreon",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Cresselia",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Darkrai",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Normal)",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Defense)",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Attack)",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Speed)",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mega Beedrill",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mega Houndoom",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mega Sableye",
-                "image": "",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mega Manectric",
-                "image": "",
-                "canBeShiny": true
-              }
-            ],
-            "shinies": []
-          }
-        }
-      },
-      {
-        "eventID": "max-mondays-2026-11-30",
-        "name": "Dynamax Cryogonal during Max Monday",
-        "eventType": "max-mondays",
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-11-30/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "season-24-twilight-trails",
-        "name": "Twilight Trails",
-        "eventType": "season",
-        "heading": "Season",
-        "link": "https://leekduck.com/events/season-24-twilight-trails/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": true,
-            "hasFieldResearchTasks": false,
-            "eventEggs": [
-              {
-                "name": "Elekid",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Magby",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Azurill",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mime Jr.",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Munchlax",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Larvesta",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Sizzlipede",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Snom",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Indeedee (Male)",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Indeedee (Female)",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Fidough",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Maschiff",
-                "eggDistance": "5 km",
-                "canBeShiny": false
-              },
-              {
-                "name": "Tyrogue",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Sableye",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Budew",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Galarian Meowth",
-                "eggDistance": "7 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Galarian Zigzagoon",
-                "eggDistance": "7 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Galarian Stunfisk",
-                "eggDistance": "7 km",
-                "canBeShiny": false
-              },
-              {
-                "name": "Galarian Slowpoke",
-                "eggDistance": "7 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Hisuian Sneasel",
-                "eggDistance": "7 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Galarian Corsola",
-                "eggDistance": "7 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Dratini",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Honedge",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Impidimp",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Bagon",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Druddigon",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Drampa",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              }
-            ]
-          }
-        }
-      },
-      {
-        "eventID": "go-pass-november-2026",
-        "name": "GO Pass: November",
-        "eventType": "go-pass",
-        "heading": "GO Pass",
-        "link": "https://leekduck.com/events/go-pass-november-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-        "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/tornadus.jpg",
-        "start": "2026-11-16T06:00:00.000",
-        "end": "2026-12-01T22:00:00.000",
-        "extraData": {
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Tornadus (Incarnate)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_11.png",
-                "canBeShiny": false
-              }
-            ],
-            "shinies": []
-          },
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-        "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/deoxys-all-formes.jpg",
-        "start": "2026-11-25T06:00:00.000",
-        "end": "2026-12-01T22:00:00.000",
-        "extraData": {
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Deoxys (Normal)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11.png",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Defense)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13.png",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Attack)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12.png",
-                "canBeShiny": true
-              },
-              {
-                "name": "Deoxys (Speed)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14.png",
-                "canBeShiny": true
-              }
-            ],
-            "shinies": [
-              {
-                "name": "Deoxys (Normal)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11_shiny.png"
-              },
-              {
-                "name": "Deoxys (Defense)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13_shiny.png"
-              },
-              {
-                "name": "Deoxys (Attack)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12_shiny.png"
-              },
-              {
-                "name": "Deoxys (Speed)",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14_shiny.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "mega-metagross-in-mega-raids-november-2026",
-        "name": "Mega Metagross in Mega Raids",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-11-25T06:00:00.000",
-        "end": "2026-12-01T22:00:00.000",
-        "extraData": {
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Mega Metagross",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
-                "canBeShiny": true
-              }
-            ],
-            "shinies": [
-              {
-                "name": "Metagross",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_376_00_shiny.png"
-              },
-              {
-                "name": "Mega Metagross",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.s.icon.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "raidhour20261202",
-        "name": "Regidrago Raid Hour",
-        "eventType": "raid-hour",
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261202/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-02T18:00:00.000",
-        "end": "2026-12-02T19:00:00.000",
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "pokemonspotlighthour2026-12-03",
-        "name": "Wimpod Spotlight Hour",
-        "eventType": "pokemon-spotlight-hour",
-        "heading": "Pokémon Spotlight Hour",
-        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-03T18:00:00.000",
-        "end": "2026-12-03T19:00:00.000",
-        "extraData": {
-          "spotlight": {
-            "name": "Wimpod",
-            "canBeShiny": true,
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-            "bonus": "2× Transfer Candy",
-            "list": [
-              {
-                "name": "Wimpod",
-                "canBeShiny": true,
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": true,
-            "hasFieldResearchTasks": false,
-            "spawns": [
-              {
-                "name": "Wimpod",
-                "canBeShiny": true
-              }
-            ]
-          }
-        }
-      },
-      {
-        "eventID": "gigantamax-inteleon-max-battle-day-2026",
-        "name": "Gigantamax Inteleon Max Battle Day",
-        "eventType": "max-battles",
-        "heading": "Max Battles",
-        "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-05-gigantamax-inteleon-max-battle-day-2026/gigantamax-inteleon-max-battle-day.jpg",
-        "start": "2026-12-05T14:00:00.000",
-        "end": "2026-12-05T17:00:00.000",
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          },
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Gigantamax Inteleon",
-                "image": "",
-                "canBeShiny": false
-              }
-            ],
-            "shinies": []
-          }
-        }
-      },
-      {
-        "eventID": "tropical-paradise-2026",
-        "name": "Tropical Paradise",
-        "eventType": "event",
-        "heading": "Event",
-        "link": "https://leekduck.com/events/tropical-paradise-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
-        "start": "2026-12-01T10:00:00.000",
-        "end": "2026-12-07T20:00:00.000",
-        "extraData": {
-          "generic": {
-            "hasSpawns": true,
-            "hasFieldResearchTasks": false,
-            "spawns": [
-              {
-                "name": "Slowpoke",
-                "canBeShiny": false
-              },
-              {
-                "name": "Shellder",
-                "canBeShiny": false
-              },
-              {
-                "name": "Wingull",
-                "canBeShiny": false
-              },
-              {
-                "name": "Slakoth",
-                "canBeShiny": false
-              },
-              {
-                "name": "Rowlet",
-                "canBeShiny": false
-              },
-              {
-                "name": "Litten",
-                "canBeShiny": false
-              },
-              {
-                "name": "Popplio",
-                "canBeShiny": false
-              },
-              {
-                "name": "Sandygast",
-                "canBeShiny": false
-              },
-              {
-                "name": "Snorlax",
-                "canBeShiny": false
-              },
-              {
-                "name": "Hoppip",
-                "canBeShiny": false
-              },
-              {
-                "name": "Lotad",
-                "canBeShiny": false
-              },
-              {
-                "name": "Shroomish",
-                "canBeShiny": false
-              },
-              {
-                "name": "Alolan Exeggutor",
-                "canBeShiny": false
-              }
-            ],
-            "eventResearch": [
-              {
-                "task": "Catch 10 Water‑type Pokémon",
-                "rewards": [
-                  {
-                    "name": "Psyduck",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Shellder",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Tentacool",
-                    "canBeShiny": true
-                  }
-                ]
-              },
-              {
-                "task": "Catch 20 Grass‑ or Water‑type Pokémon",
-                "rewards": [
-                  {
-                    "name": "Breloom",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "Ludicolo",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "Slowbro",
-                    "canBeShiny": true
-                  }
-                ]
-              },
-              {
-                "task": "Power up Water‑type Pokémon 10 times",
-                "rewards": [
-                  {
-                    "name": "×25",
-                    "canBeShiny": false
-                  }
-                ]
-              },
-              {
-                "task": "Win a raid",
-                "rewards": [
-                  {
-                    "name": "Cloyster",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "Shellder",
-                    "canBeShiny": true
-                  },
-                  {
-                    "name": "Starmie",
-                    "canBeShiny": false
-                  },
-                  {
-                    "name": "Staryu",
-                    "canBeShiny": true
-                  }
-                ]
-              }
-            ]
-          },
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Alolan Diglett",
-                "image": "",
-                "canBeShiny": false
-              },
-              {
-                "name": "Frillish (Female)",
-                "image": "",
-                "canBeShiny": false
-              },
-              {
-                "name": "Frillish (Male)",
-                "image": "",
-                "canBeShiny": false
-              },
-              {
-                "name": "Sandygast",
-                "image": "",
-                "canBeShiny": false
-              },
-              {
-                "name": "Pyukumuku",
-                "image": "",
-                "canBeShiny": false
-              },
-              {
-                "name": "Mega Slowbro",
-                "image": "",
-                "canBeShiny": false
-              }
-            ],
-            "shinies": []
-          }
-        }
-      },
       {
         "eventID": "max-mondays-2026-12-07",
         "name": "Dynamax Deino during Max Monday",
@@ -772,8 +11,8 @@
         "heading": "Max Mondays",
         "link": "https://leekduck.com/events/max-mondays-2026-12-07/",
         "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": "2026-12-07T06:00:00.000",
-        "end": "2026-12-07T21:00:00.000",
+        "start": null,
+        "end": null,
         "extraData": {
           "generic": {
             "hasSpawns": false,
@@ -788,8 +27,8 @@
         "heading": "GO Battle League",
         "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
         "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-        "start": "2026-12-01T21:00:00.000Z",
-        "end": "2026-12-08T21:00:00.000Z",
+        "start": null,
+        "end": null,
         "extraData": {
           "generic": {
             "hasSpawns": false,
@@ -865,7 +104,7 @@
       },
       {
         "eventID": "raidhour20261209",
-        "name": "Unannounced Raid Hour",
+        "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
         "eventType": "raid-hour",
         "heading": "Raid Hour",
         "link": "https://leekduck.com/events/raidhour20261209/",
@@ -1268,11 +507,43 @@
                 "canBeShiny": true
               },
               {
+                "name": "Porygon",
+                "canBeShiny": true
+              },
+              {
+                "name": "Mudkip",
+                "canBeShiny": true
+              },
+              {
+                "name": "Bagon",
+                "canBeShiny": true
+              },
+              {
                 "name": "Starly",
                 "canBeShiny": true
               },
               {
+                "name": "Cottonee",
+                "canBeShiny": true
+              },
+              {
+                "name": "Wimpod",
+                "canBeShiny": true
+              },
+              {
                 "name": "Grookey",
+                "canBeShiny": true
+              },
+              {
+                "name": "Flamigo",
+                "canBeShiny": true
+              },
+              {
+                "name": "Grumpig",
+                "canBeShiny": true
+              },
+              {
+                "name": "Flygon",
                 "canBeShiny": true
               },
               {
@@ -1286,10 +557,37 @@
             ],
             "eventResearch": [
               {
-                "task": "???",
+                "task": "Power up Pokémon 10 times",
                 "rewards": [
                   {
-                    "name": "×?",
+                    "name": "×2",
+                    "canBeShiny": false
+                  }
+                ]
+              },
+              {
+                "task": "Evolve a Pokémon",
+                "rewards": [
+                  {
+                    "name": "×2",
+                    "canBeShiny": false
+                  }
+                ]
+              },
+              {
+                "task": "Evolve 3 Pokémon",
+                "rewards": [
+                  {
+                    "name": "×5",
+                    "canBeShiny": false
+                  }
+                ]
+              },
+              {
+                "task": "Win a raid",
+                "rewards": [
+                  {
+                    "name": "×2",
                     "canBeShiny": false
                   }
                 ]
@@ -1819,12 +1117,12 @@
         }
       },
       {
-        "eventID": "hatch-day-december-2026",
-        "name": "Hatch Day",
+        "eventID": "chingling-hatch-day-2026",
+        "name": "Chingling Hatch Day",
         "eventType": "event",
         "heading": "Event",
-        "link": "https://leekduck.com/events/hatch-day-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
         "start": "2026-12-26T11:00:00.000",
         "end": "2026-12-26T17:00:00.000",
         "extraData": {
@@ -1840,12 +1138,12 @@
         "eventType": "event",
         "heading": "Event",
         "link": "https://leekduck.com/events/winter-holiday-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
         "start": "2026-12-22T10:00:00.000",
         "end": "2026-12-28T20:00:00.000",
         "extraData": {
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -2136,13 +1434,125 @@
         "eventType": "event",
         "heading": "Event",
         "link": "https://leekduck.com/events/new-years-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
         "start": "2026-12-29T10:00:00.000",
         "end": "2027-01-04T20:00:00.000",
         "extraData": {
           "generic": {
             "hasSpawns": false,
-            "hasFieldResearchTasks": false
+            "hasFieldResearchTasks": false,
+            "eventEggs": [
+              {
+                "name": "Pichu",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Cleffa",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Igglybuff",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Togepi",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Tyrogue",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Smoochum",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Elekid",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Magby",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Azurill",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Wynaut",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Budew",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Chingling",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Bonsly",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Happiny",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Munchlax",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Riolu",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Mantyke",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Toxel",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              }
+            ]
+          },
+          "raidbattles": {
+            "bosses": [
+              {
+                "name": "Party Top Hat Pikachu",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Ribbon Jigglypuff",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "New Years Hat Hoothoot",
+                "image": "",
+                "canBeShiny": true
+              }
+            ],
+            "shinies": []
           }
         }
       },
@@ -2562,12 +1972,532 @@
         "eventType": "pokemon-go-tour",
         "heading": "Pokémon GO Tour",
         "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": "2027-02-18T16:00:00.000Z",
-        "end": "2027-02-21T15:59:59.000Z",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
+        "start": "2027-02-19T01:00:00.000Z",
+        "end": "2027-02-21T09:00:00.000Z",
         "extraData": {
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
+            "hasFieldResearchTasks": false,
+            "spawns": [
+              {
+                "name": "Alolan Rattata",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Grimer",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Marowak",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rowlet",
+                "canBeShiny": true
+              },
+              {
+                "name": "Litten",
+                "canBeShiny": true
+              },
+              {
+                "name": "Popplio",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pikipek",
+                "canBeShiny": true
+              },
+              {
+                "name": "Yungoos",
+                "canBeShiny": true
+              },
+              {
+                "name": "Crabrawler",
+                "canBeShiny": true
+              },
+              {
+                "name": "Stufful",
+                "canBeShiny": true
+              },
+              {
+                "name": "Passimian",
+                "canBeShiny": true
+              },
+              {
+                "name": "Komala",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Geodude",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Marowak",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rowlet",
+                "canBeShiny": true
+              },
+              {
+                "name": "Litten",
+                "canBeShiny": true
+              },
+              {
+                "name": "Popplio",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rockruff",
+                "canBeShiny": true
+              },
+              {
+                "name": "Mareanie",
+                "canBeShiny": true
+              },
+              {
+                "name": "Dewpider",
+                "canBeShiny": true
+              },
+              {
+                "name": "Fomantis",
+                "canBeShiny": true
+              },
+              {
+                "name": "Wimpod",
+                "canBeShiny": true
+              },
+              {
+                "name": "Bruxish",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Raichu",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Sandshrew",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Vulpix",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Meowth",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rowlet",
+                "canBeShiny": true
+              },
+              {
+                "name": "Litten",
+                "canBeShiny": true
+              },
+              {
+                "name": "Popplio",
+                "canBeShiny": true
+              },
+              {
+                "name": "Grubbin",
+                "canBeShiny": true
+              },
+              {
+                "name": "Sandygast",
+                "canBeShiny": true
+              },
+              {
+                "name": "Togedemaru",
+                "canBeShiny": true
+              },
+              {
+                "name": "Mimikyu",
+                "canBeShiny": false
+              },
+              {
+                "name": "Alolan Raichu",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Diglett",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Exeggutor",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rowlet",
+                "canBeShiny": true
+              },
+              {
+                "name": "Litten",
+                "canBeShiny": true
+              },
+              {
+                "name": "Popplio",
+                "canBeShiny": true
+              },
+              {
+                "name": "Cutiefly",
+                "canBeShiny": true
+              },
+              {
+                "name": "Mudbray",
+                "canBeShiny": true
+              },
+              {
+                "name": "Morelull",
+                "canBeShiny": true
+              },
+              {
+                "name": "Bounsweet",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oranguru",
+                "canBeShiny": true
+              },
+              {
+                "name": "Jangmo-o",
+                "canBeShiny": true
+              },
+              {
+                "name": "Drampa",
+                "canBeShiny": true
+              },
+              {
+                "name": "Dhelmise",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pikachu wearing Elio's cap",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pikachu wearing Selene's beanie",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pikachu wearing Elio's hat",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pikachu wearing Selene's hat",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown A",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown L",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown M",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown N",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown O",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown S",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown U",
+                "canBeShiny": true
+              }
+            ],
+            "eventEggs": [
+              {
+                "name": "Alolan Sandshrew",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Vulpix",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Diglett",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Meowth",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Geodude",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Alolan Grimer",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Exeggcute",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Cubone",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pichu",
+                "eggDistance": "2 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rockruff",
+                "eggDistance": "5 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Salandit",
+                "eggDistance": "5 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Turtonator",
+                "eggDistance": "5 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Drampa",
+                "eggDistance": "5 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Dhelmise",
+                "eggDistance": "5 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oricorio (Baile Style)",
+                "eggDistance": "10 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oricorio (Pom-Pom Style)",
+                "eggDistance": "10 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oricorio (Pa'u Style)",
+                "eggDistance": "10 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oricorio (Sensu Style)",
+                "eggDistance": "10 km",
+                "canBeShiny": true
+              },
+              {
+                "name": "Comfey",
+                "eggDistance": "10 km",
+                "canBeShiny": true
+              }
+            ]
+          },
+          "raidbattles": {
+            "bosses": [
+              {
+                "name": "Pyukumuku",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Type: Null",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Solgaleo",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Lunala",
+                "image": "",
+                "canBeShiny": true
+              }
+            ],
+            "shinies": []
+          }
+        }
+      },
+      {
+        "eventID": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+        "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+        "start": "2027-02-19T09:00:00.000Z",
+        "end": "2027-02-21T11:00:00.000Z",
+        "extraData": {
+          "generic": {
+            "hasSpawns": true,
+            "hasFieldResearchTasks": false,
+            "spawns": [
+              {
+                "name": "Alolan Rattata",
+                "canBeShiny": true
+              },
+              {
+                "name": "Clefairy",
+                "canBeShiny": true
+              },
+              {
+                "name": "Oddish",
+                "canBeShiny": true
+              },
+              {
+                "name": "Spinarak",
+                "canBeShiny": true
+              },
+              {
+                "name": "Misdreavus",
+                "canBeShiny": true
+              },
+              {
+                "name": "Teddiursa",
+                "canBeShiny": true
+              },
+              {
+                "name": "Surskit",
+                "canBeShiny": true
+              },
+              {
+                "name": "Lunatone",
+                "canBeShiny": true
+              },
+              {
+                "name": "Elgyem",
+                "canBeShiny": true
+              },
+              {
+                "name": "Vullaby",
+                "canBeShiny": true
+              },
+              {
+                "name": "Rockruff",
+                "canBeShiny": true
+              },
+              {
+                "name": "Morelull",
+                "canBeShiny": true
+              },
+              {
+                "name": "Greavard",
+                "canBeShiny": true
+              },
+              {
+                "name": "Umbreon",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown A",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown L",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown R",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown T",
+                "canBeShiny": true
+              },
+              {
+                "name": "Unown U",
+                "canBeShiny": true
+              }
+            ]
+          },
+          "raidbattles": {
+            "bosses": [
+              {
+                "name": "Nihilego",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Buzzwole",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Pheromosa",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Xurkitree",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Celesteela",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Kartana",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Guzzlord",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Stakataka",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Blacephalon",
+                "image": "",
+                "canBeShiny": true
+              }
+            ],
+            "shinies": []
+          }
+        }
+      },
+      {
+        "eventID": "pokemon-go-tour-alola-los-angeles-2027",
+        "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+        "start": "2027-02-19T17:00:00.000Z",
+        "end": "2027-02-22T01:00:00.000Z",
+        "extraData": {
+          "generic": {
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -2949,17 +2879,17 @@
         }
       },
       {
-        "eventID": "pokemon-go-tour-alola-los-angeles-2027",
-        "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+        "eventID": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+        "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
         "eventType": "pokemon-go-tour",
         "heading": "Pokémon GO Tour",
-        "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": "2027-02-19T08:00:00.000Z",
-        "end": "2027-02-22T07:59:59.000Z",
+        "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+        "start": "2027-02-20T02:00:00.000Z",
+        "end": "2027-02-22T04:00:00.000Z",
         "extraData": {
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -2967,67 +2897,39 @@
                 "canBeShiny": true
               },
               {
-                "name": "Alolan Grimer",
+                "name": "Clefairy",
                 "canBeShiny": true
               },
               {
-                "name": "Alolan Marowak",
+                "name": "Oddish",
                 "canBeShiny": true
               },
               {
-                "name": "Rowlet",
+                "name": "Spinarak",
                 "canBeShiny": true
               },
               {
-                "name": "Litten",
+                "name": "Misdreavus",
                 "canBeShiny": true
               },
               {
-                "name": "Popplio",
+                "name": "Teddiursa",
                 "canBeShiny": true
               },
               {
-                "name": "Pikipek",
+                "name": "Surskit",
                 "canBeShiny": true
               },
               {
-                "name": "Yungoos",
+                "name": "Lunatone",
                 "canBeShiny": true
               },
               {
-                "name": "Crabrawler",
+                "name": "Elgyem",
                 "canBeShiny": true
               },
               {
-                "name": "Stufful",
-                "canBeShiny": true
-              },
-              {
-                "name": "Passimian",
-                "canBeShiny": true
-              },
-              {
-                "name": "Komala",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Geodude",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Marowak",
-                "canBeShiny": true
-              },
-              {
-                "name": "Rowlet",
-                "canBeShiny": true
-              },
-              {
-                "name": "Litten",
-                "canBeShiny": true
-              },
-              {
-                "name": "Popplio",
+                "name": "Vullaby",
                 "canBeShiny": true
               },
               {
@@ -3035,139 +2937,15 @@
                 "canBeShiny": true
               },
               {
-                "name": "Mareanie",
-                "canBeShiny": true
-              },
-              {
-                "name": "Dewpider",
-                "canBeShiny": true
-              },
-              {
-                "name": "Fomantis",
-                "canBeShiny": true
-              },
-              {
-                "name": "Wimpod",
-                "canBeShiny": true
-              },
-              {
-                "name": "Bruxish",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Raichu",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Sandshrew",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Vulpix",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Meowth",
-                "canBeShiny": true
-              },
-              {
-                "name": "Rowlet",
-                "canBeShiny": true
-              },
-              {
-                "name": "Litten",
-                "canBeShiny": true
-              },
-              {
-                "name": "Popplio",
-                "canBeShiny": true
-              },
-              {
-                "name": "Grubbin",
-                "canBeShiny": true
-              },
-              {
-                "name": "Sandygast",
-                "canBeShiny": true
-              },
-              {
-                "name": "Togedemaru",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mimikyu",
-                "canBeShiny": false
-              },
-              {
-                "name": "Alolan Raichu",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Diglett",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Exeggutor",
-                "canBeShiny": true
-              },
-              {
-                "name": "Rowlet",
-                "canBeShiny": true
-              },
-              {
-                "name": "Litten",
-                "canBeShiny": true
-              },
-              {
-                "name": "Popplio",
-                "canBeShiny": true
-              },
-              {
-                "name": "Cutiefly",
-                "canBeShiny": true
-              },
-              {
-                "name": "Mudbray",
-                "canBeShiny": true
-              },
-              {
                 "name": "Morelull",
                 "canBeShiny": true
               },
               {
-                "name": "Bounsweet",
+                "name": "Greavard",
                 "canBeShiny": true
               },
               {
-                "name": "Oranguru",
-                "canBeShiny": true
-              },
-              {
-                "name": "Jangmo-o",
-                "canBeShiny": true
-              },
-              {
-                "name": "Drampa",
-                "canBeShiny": true
-              },
-              {
-                "name": "Dhelmise",
-                "canBeShiny": true
-              },
-              {
-                "name": "Pikachu wearing Elio's cap",
-                "canBeShiny": true
-              },
-              {
-                "name": "Pikachu wearing Selene's beanie",
-                "canBeShiny": true
-              },
-              {
-                "name": "Pikachu wearing Elio's hat",
-                "canBeShiny": true
-              },
-              {
-                "name": "Pikachu wearing Selene's hat",
+                "name": "Umbreon",
                 "canBeShiny": true
               },
               {
@@ -3179,120 +2957,15 @@
                 "canBeShiny": true
               },
               {
-                "name": "Unown M",
+                "name": "Unown R",
                 "canBeShiny": true
               },
               {
-                "name": "Unown N",
-                "canBeShiny": true
-              },
-              {
-                "name": "Unown O",
-                "canBeShiny": true
-              },
-              {
-                "name": "Unown S",
+                "name": "Unown T",
                 "canBeShiny": true
               },
               {
                 "name": "Unown U",
-                "canBeShiny": true
-              }
-            ],
-            "eventEggs": [
-              {
-                "name": "Alolan Sandshrew",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Vulpix",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Diglett",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Meowth",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Geodude",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Alolan Grimer",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Exeggcute",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Cubone",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Pichu",
-                "eggDistance": "2 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Rockruff",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Salandit",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Turtonator",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Drampa",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Dhelmise",
-                "eggDistance": "5 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Oricorio (Baile Style)",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Oricorio (Pom-Pom Style)",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Oricorio (Pa'u Style)",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Oricorio (Sensu Style)",
-                "eggDistance": "10 km",
-                "canBeShiny": true
-              },
-              {
-                "name": "Comfey",
-                "eggDistance": "10 km",
                 "canBeShiny": true
               }
             ]
@@ -3300,22 +2973,47 @@
           "raidbattles": {
             "bosses": [
               {
-                "name": "Pyukumuku",
+                "name": "Nihilego",
                 "image": "",
                 "canBeShiny": true
               },
               {
-                "name": "Type: Null",
+                "name": "Buzzwole",
                 "image": "",
                 "canBeShiny": true
               },
               {
-                "name": "Solgaleo",
+                "name": "Pheromosa",
                 "image": "",
                 "canBeShiny": true
               },
               {
-                "name": "Lunala",
+                "name": "Xurkitree",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Celesteela",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Kartana",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Guzzlord",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Stakataka",
+                "image": "",
+                "canBeShiny": true
+              },
+              {
+                "name": "Blacephalon",
                 "image": "",
                 "canBeShiny": true
               }
@@ -3346,12 +3044,12 @@
         "eventType": "pokemon-go-tour",
         "heading": "Pokémon GO Tour",
         "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-        "start": "2027-02-27T00:00:00.000",
-        "end": "2027-02-28T23:59:59.000",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
+        "start": "2027-02-27T10:00:00.000",
+        "end": "2027-02-28T18:00:00.000",
         "extraData": {
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -4058,167 +3756,115 @@
     ],
     "raids": [
       {
-        "name": "Alolan Diglett",
+        "name": "Bagon",
         "tier": "1-Star Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "ground",
-            "image": "https://leekduck.com/assets/img/types/ground.png"
-          },
-          {
-            "name": "steel",
-            "image": "https://leekduck.com/assets/img/types/steel.png"
+            "name": "dragon",
+            "image": "https://leekduck.com/assets/img/types/dragon.png"
           }
         ],
         "combatPower": {
           "normal": {
-            "min": 352,
-            "max": 389
+            "min": 612,
+            "max": 660
           },
           "boosted": {
-            "min": 440,
-            "max": 486
+            "min": 765,
+            "max": 826
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png"
+      },
+      {
+        "name": "Litten",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "fire",
+            "image": "https://leekduck.com/assets/img/types/fire.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 545,
+            "max": 591
+          },
+          "boosted": {
+            "min": 682,
+            "max": 739
           }
         },
         "boostedWeather": [
           {
             "name": "sunny",
             "image": "https://leekduck.com/assets/img/weather/sunny.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+      },
+      {
+        "name": "Frigibax",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "dragon",
+            "image": "https://leekduck.com/assets/img/types/dragon.png"
+          },
+          {
+            "name": "ice",
+            "image": "https://leekduck.com/assets/img/types/ice.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 662,
+            "max": 712
+          },
+          "boosted": {
+            "min": 827,
+            "max": 891
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
           },
           {
             "name": "snow",
             "image": "https://leekduck.com/assets/img/weather/snowy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
       },
       {
-        "name": "Frillish",
-        "tier": "1-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "water",
-            "image": "https://leekduck.com/assets/img/types/water.png"
-          },
-          {
-            "name": "ghost",
-            "image": "https://leekduck.com/assets/img/types/ghost.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 668,
-            "max": 718
-          },
-          "boosted": {
-            "min": 835,
-            "max": 898
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "rainy",
-            "image": "https://leekduck.com/assets/img/weather/rainy.png"
-          },
-          {
-            "name": "fog",
-            "image": "https://leekduck.com/assets/img/weather/foggy.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png"
-      },
-      {
-        "name": "Frillish (Female)",
-        "tier": "1-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "water",
-            "image": "https://leekduck.com/assets/img/types/water.png"
-          },
-          {
-            "name": "ghost",
-            "image": "https://leekduck.com/assets/img/types/ghost.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 668,
-            "max": 718
-          },
-          "boosted": {
-            "min": 835,
-            "max": 898
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "rainy",
-            "image": "https://leekduck.com/assets/img/weather/rainy.png"
-          },
-          {
-            "name": "fog",
-            "image": "https://leekduck.com/assets/img/weather/foggy.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png"
-      },
-      {
-        "name": "Sandygast",
-        "tier": "1-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "ghost",
-            "image": "https://leekduck.com/assets/img/types/ghost.png"
-          },
-          {
-            "name": "ground",
-            "image": "https://leekduck.com/assets/img/types/ground.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 655,
-            "max": 705
-          },
-          "boosted": {
-            "min": 819,
-            "max": 881
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "fog",
-            "image": "https://leekduck.com/assets/img/weather/foggy.png"
-          },
-          {
-            "name": "sunny",
-            "image": "https://leekduck.com/assets/img/weather/sunny.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png"
-      },
-      {
-        "name": "Pyukumuku",
+        "name": "Raichu",
         "tier": "3-Star Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "water",
-            "image": "https://leekduck.com/assets/img/types/water.png"
+            "name": "electric",
+            "image": "https://leekduck.com/assets/img/types/electric.png"
           }
         ],
         "combatPower": {
           "normal": {
-            "min": 729,
-            "max": 784
+            "min": 1180,
+            "max": 1247
           },
           "boosted": {
-            "min": 912,
-            "max": 980
+            "min": 1476,
+            "max": 1558
           }
         },
         "boostedWeather": [
@@ -4227,26 +3873,90 @@
             "image": "https://leekduck.com/assets/img/weather/rainy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png"
       },
       {
-        "name": "Deoxys (Normal)",
-        "tier": "5-Star Raids",
+        "name": "Garchomp",
+        "tier": "3-Star Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "psychic",
-            "image": "https://leekduck.com/assets/img/types/psychic.png"
+            "name": "dragon",
+            "image": "https://leekduck.com/assets/img/types/dragon.png"
+          },
+          {
+            "name": "ground",
+            "image": "https://leekduck.com/assets/img/types/ground.png"
           }
         ],
         "combatPower": {
           "normal": {
-            "min": 1717,
-            "max": 1806
+            "min": 2174,
+            "max": 2264
           },
           "boosted": {
-            "min": 2146,
-            "max": 2257
+            "min": 2718,
+            "max": 2830
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          },
+          {
+            "name": "sunny",
+            "image": "https://leekduck.com/assets/img/weather/sunny.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png"
+      },
+      {
+        "name": "Rillaboom",
+        "tier": "3-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "grass",
+            "image": "https://leekduck.com/assets/img/types/grass.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 1817,
+            "max": 1899
+          },
+          "boosted": {
+            "min": 2272,
+            "max": 2374
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "sunny",
+            "image": "https://leekduck.com/assets/img/weather/sunny.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png"
+      },
+      {
+        "name": "Regidrago",
+        "tier": "5-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "dragon",
+            "image": "https://leekduck.com/assets/img/types/dragon.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 1614,
+            "max": 1699
+          },
+          "boosted": {
+            "min": 2017,
+            "max": 2124
           }
         },
         "boostedWeather": [
@@ -4255,100 +3965,16 @@
             "image": "https://leekduck.com/assets/img/weather/windy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png"
       },
       {
-        "name": "Deoxys (Defense)",
-        "tier": "5-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "psychic",
-            "image": "https://leekduck.com/assets/img/types/psychic.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 1228,
-            "max": 1299
-          },
-          "boosted": {
-            "min": 1535,
-            "max": 1624
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "windy",
-            "image": "https://leekduck.com/assets/img/weather/windy.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fDEFENSE.icon.png"
-      },
-      {
-        "name": "Deoxys (Attack)",
-        "tier": "5-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "psychic",
-            "image": "https://leekduck.com/assets/img/types/psychic.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 1372,
-            "max": 1474
-          },
-          "boosted": {
-            "min": 1716,
-            "max": 1842
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "windy",
-            "image": "https://leekduck.com/assets/img/weather/windy.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fATTACK.icon.png"
-      },
-      {
-        "name": "Deoxys (Speed)",
-        "tier": "5-Star Raids",
-        "canBeShiny": true,
-        "types": [
-          {
-            "name": "psychic",
-            "image": "https://leekduck.com/assets/img/types/psychic.png"
-          }
-        ],
-        "combatPower": {
-          "normal": {
-            "min": 1568,
-            "max": 1645
-          },
-          "boosted": {
-            "min": 1960,
-            "max": 2056
-          }
-        },
-        "boostedWeather": [
-          {
-            "name": "windy",
-            "image": "https://leekduck.com/assets/img/weather/windy.png"
-          }
-        ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fSPEED.icon.png"
-      },
-      {
-        "name": "Mega Metagross",
+        "name": "Mega Slowbro",
         "tier": "Mega Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "steel",
-            "image": "https://leekduck.com/assets/img/types/steel.png"
+            "name": "water",
+            "image": "https://leekduck.com/assets/img/types/water.png"
           },
           {
             "name": "psychic",
@@ -4357,25 +3983,25 @@
         ],
         "combatPower": {
           "normal": {
-            "min": 2078,
-            "max": 2166
+            "min": 1382,
+            "max": 1454
           },
           "boosted": {
-            "min": 2598,
-            "max": 2708
+            "min": 1728,
+            "max": 1817
           }
         },
         "boostedWeather": [
           {
-            "name": "snow",
-            "image": "https://leekduck.com/assets/img/weather/snowy.png"
+            "name": "rainy",
+            "image": "https://leekduck.com/assets/img/weather/rainy.png"
           },
           {
             "name": "windy",
             "image": "https://leekduck.com/assets/img/weather/windy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png"
       },
       {
         "name": "Shadow Dratini",
@@ -4607,111 +4233,6 @@
       }
     ],
     "research": [
-      {
-        "text": "<span>Catch 10 Water-type Pokémon</span>",
-        "rewards": [
-          {
-            "name": "Psyduck",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm54.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 439,
-              "max": 474
-            }
-          },
-          {
-            "name": "Tentacool",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm72.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 411,
-              "max": 446
-            }
-          },
-          {
-            "name": "Shellder",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 428,
-              "max": 463
-            }
-          }
-        ]
-      },
-      {
-        "text": "<span>Catch 20 Grass- or Water-type Pokémon</span>",
-        "rewards": [
-          {
-            "name": "Slowbro",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm80.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 1037,
-              "max": 1090
-            }
-          },
-          {
-            "name": "Ludicolo",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm272.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 944,
-              "max": 995
-            }
-          },
-          {
-            "name": "Breloom",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm286.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 1071,
-              "max": 1126
-            }
-          }
-        ]
-      },
-      {
-        "text": "<span>Win a raid</span>",
-        "rewards": [
-          {
-            "name": "Shellder",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 428,
-              "max": 463
-            }
-          },
-          {
-            "name": "Cloyster",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm91.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 1037,
-              "max": 1092
-            }
-          },
-          {
-            "name": "Staryu",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm120.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 459,
-              "max": 495
-            }
-          },
-          {
-            "name": "Starmie",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm121.icon.png",
-            "canBeShiny": false,
-            "combatPower": {
-              "min": 1053,
-              "max": 1107
-            }
-          }
-        ]
-      },
       {
         "text": "<span>Catch 7 Pokémon</span>",
         "type": "catch",

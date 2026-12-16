@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:46:02.590Z",
+  "generatedAt": "2026-12-16T18:58:31.497Z",
   "source": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data",
   "data": {
     "events": [
@@ -784,6 +784,22 @@
         }
       },
       {
+        "eventID": "holiday-gift-timed-research",
+        "name": "Holiday Gift Timed Research",
+        "eventType": "timed-research",
+        "heading": "Timed Research",
+        "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+        "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+        "start": "2026-12-25T00:00:00.000",
+        "end": "2026-12-28T20:00:00.000",
+        "extraData": {
+          "generic": {
+            "hasSpawns": false,
+            "hasFieldResearchTasks": false
+          }
+        }
+      },
+      {
         "eventID": "max-mondays-2026-12-28",
         "name": "Dynamax Magikarp during Max Monday",
         "eventType": "max-mondays",
@@ -1239,6 +1255,22 @@
         }
       },
       {
+        "eventID": "earn-xp-every-day",
+        "name": "Earn XP Every Day",
+        "eventType": "timed-research",
+        "heading": "Timed Research",
+        "link": "https://leekduck.com/events/earn-xp-every-day/",
+        "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+        "start": "2026-12-15T10:00:00.000",
+        "end": "2027-01-03T10:00:00.000",
+        "extraData": {
+          "generic": {
+            "hasSpawns": false,
+            "hasFieldResearchTasks": false
+          }
+        }
+      },
+      {
         "eventID": "new-years-2027",
         "name": "New Year's 2027",
         "eventType": "event",
@@ -1612,12 +1644,12 @@
         "eventType": "event",
         "heading": "Event",
         "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
         "start": "2027-01-05T10:00:00.000",
         "end": "2027-01-11T20:00:00.000",
         "extraData": {
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -1801,16 +1833,264 @@
       },
       {
         "eventID": "january-communityday2027",
-        "name": "January Community Day",
+        "name": "Charcadet Community Day",
         "eventType": "community-day",
         "heading": "Community Day",
         "link": "https://leekduck.com/events/january-communityday2027/",
-        "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
         "start": "2027-01-16T14:00:00.000",
         "end": "2027-01-16T17:00:00.000",
         "extraData": {
+          "communityday": {
+            "spawns": [
+              {
+                "name": "Charcadet",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png"
+              }
+            ],
+            "bonuses": [
+              {
+                "text": "Increased Spawns",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
+              },
+              {
+                "text": "3x Catch Stardust",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust3x.png"
+              },
+              {
+                "text": "2x Catch Candy",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png"
+              },
+              {
+                "text": "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candyxl.png"
+              },
+              {
+                "text": "3-hour Incense",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
+              },
+              {
+                "text": "1-hour Lures*",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
+              },
+              {
+                "text": "One additional Special Trade for a maximum of two for the day*",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png"
+              },
+              {
+                "text": "50% less Stardust for trades*",
+                "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png"
+              }
+            ],
+            "bonusDisclaimers": [
+              "* The one-hour Lure Module bonus and both trade bonuses run until <strong>9:00 p.m. local time</strong>.",
+              "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise."
+            ],
+            "shinies": [
+              {
+                "name": "Charcadet",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.s.icon.png"
+              },
+              {
+                "name": "Armarouge",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png"
+              },
+              {
+                "name": "Ceruledge",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.icon.png"
+              }
+            ],
+            "specialresearch": [
+              {
+                "name": "Charcadet Community Day (1/3)",
+                "step": 1,
+                "tasks": [
+                  {
+                    "text": "Catch 3 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 5 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 10 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Make 7 Nice Throws",
+                    "reward": {
+                      "text": "Ultra Ball ×20",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                    }
+                  },
+                  {
+                    "text": "Make 5 Great Throws",
+                    "reward": {
+                      "text": "Star Piece ×1",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Star%20Piece.png"
+                    }
+                  },
+                  {
+                    "text": "Make 5 Curveball Throws",
+                    "reward": {
+                      "text": "Incense ×1",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                    }
+                  }
+                ],
+                "rewards": [
+                  {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  },
+                  {
+                    "text": "×50",
+                    "image": "https://cdn.leekduck.com/assets/img/candy/regular/935.png"
+                  },
+                  {
+                    "text": "×5",
+                    "image": "https://cdn.leekduck.com/assets/img/candy/xl/935.png"
+                  }
+                ]
+              },
+              {
+                "name": "Charcadet Community Day (2/3)",
+                "step": 2,
+                "tasks": [
+                  {
+                    "text": "Catch 3 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 5 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 10 Pokémon",
+                    "reward": {
+                      "text": "Armarouge",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm936.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Use 3 Berries to help catch Pokémon",
+                    "reward": {
+                      "text": "Ultra Ball ×20",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                    }
+                  },
+                  {
+                    "text": "Use 5 Berries to help catch Pokémon",
+                    "reward": {
+                      "text": "Charged TM ×1",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png"
+                    }
+                  },
+                  {
+                    "text": "Use 7 Berries to help catch Pokémon",
+                    "reward": {
+                      "text": "Silver Pinap Berry ×3",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                    }
+                  }
+                ],
+                "rewards": [
+                  {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  },
+                  {
+                    "text": "×7500",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                  },
+                  {
+                    "text": "×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                  }
+                ]
+              },
+              {
+                "name": "Charcadet Community Day (3/3)",
+                "step": 3,
+                "tasks": [
+                  {
+                    "text": "Catch 3 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 5 Pokémon",
+                    "reward": {
+                      "text": "Charcadet",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Catch 10 Pokémon",
+                    "reward": {
+                      "text": "Ceruledge",
+                      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm937.icon.png"
+                    }
+                  },
+                  {
+                    "text": "Spin 3 PokéStops or Gyms",
+                    "reward": {
+                      "text": "Ultra Ball ×20",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                    }
+                  },
+                  {
+                    "text": "Spin 5 PokéStops or Gyms",
+                    "reward": {
+                      "text": "Rocket Radar ×1",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                    }
+                  },
+                  {
+                    "text": "Explore 1 km",
+                    "reward": {
+                      "text": "Premium Battle Pass ×1",
+                      "image": "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png"
+                    }
+                  }
+                ],
+                "rewards": [
+                  {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  },
+                  {
+                    "text": "10000 XP",
+                    "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                  },
+                  {
+                    "text": "×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png"
+                  }
+                ]
+              }
+            ]
+          },
           "generic": {
-            "hasSpawns": false,
+            "hasSpawns": true,
             "hasFieldResearchTasks": false,
             "spawns": [
               {
@@ -4202,6 +4482,218 @@
       }
     ],
     "raids": [
+      {
+        "name": "Sableye",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "dark",
+            "image": "https://leekduck.com/assets/img/types/dark.png"
+          },
+          {
+            "name": "ghost",
+            "image": "https://leekduck.com/assets/img/types/ghost.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 789,
+            "max": 843
+          },
+          "boosted": {
+            "min": 986,
+            "max": 1054
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "fog",
+            "image": "https://leekduck.com/assets/img/weather/foggy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png"
+      },
+      {
+        "name": "Meditite",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "fighting",
+            "image": "https://leekduck.com/assets/img/types/fighting.png"
+          },
+          {
+            "name": "psychic",
+            "image": "https://leekduck.com/assets/img/types/psychic.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 359,
+            "max": 396
+          },
+          "boosted": {
+            "min": 449,
+            "max": 495
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "cloudy",
+            "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+          },
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png"
+      },
+      {
+        "name": "Timburr",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "fighting",
+            "image": "https://leekduck.com/assets/img/types/fighting.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 699,
+            "max": 751
+          },
+          "boosted": {
+            "min": 874,
+            "max": 939
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "cloudy",
+            "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png"
+      },
+      {
+        "name": "Yamask",
+        "tier": "1-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "ghost",
+            "image": "https://leekduck.com/assets/img/types/ghost.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 516,
+            "max": 561
+          },
+          "boosted": {
+            "min": 646,
+            "max": 701
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "fog",
+            "image": "https://leekduck.com/assets/img/weather/foggy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png"
+      },
+      {
+        "name": "Wobbuffet",
+        "tier": "3-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "psychic",
+            "image": "https://leekduck.com/assets/img/types/psychic.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 532,
+            "max": 586
+          },
+          "boosted": {
+            "min": 665,
+            "max": 733
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png"
+      },
+      {
+        "name": "Chimecho",
+        "tier": "3-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "psychic",
+            "image": "https://leekduck.com/assets/img/types/psychic.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 1224,
+            "max": 1291
+          },
+          "boosted": {
+            "min": 1530,
+            "max": 1614
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png"
+      },
+      {
+        "name": "Hisuian Braviary",
+        "tier": "3-Star Raids",
+        "canBeShiny": true,
+        "types": [
+          {
+            "name": "psychic",
+            "image": "https://leekduck.com/assets/img/types/psychic.png"
+          },
+          {
+            "name": "flying",
+            "image": "https://leekduck.com/assets/img/types/flying.png"
+          }
+        ],
+        "combatPower": {
+          "normal": {
+            "min": 1531,
+            "max": 1608
+          },
+          "boosted": {
+            "min": 1914,
+            "max": 2010
+          }
+        },
+        "boostedWeather": [
+          {
+            "name": "windy",
+            "image": "https://leekduck.com/assets/img/weather/windy.png"
+          }
+        ],
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png"
+      },
       {
         "name": "Latias",
         "tier": "5-Star Raids",

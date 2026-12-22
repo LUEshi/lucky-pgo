@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:56:57.878Z",
-  "weekOf": "2026-12-15",
+  "generatedAt": "2026-12-22T02:00:17.295Z",
+  "weekOf": "2026-12-22",
   "rules": {
     "version": 5,
     "pvpTopRank": 100,
@@ -25,9 +25,9 @@
     "lookaheadDays": 7
   },
   "data": {
-    "snapshotDate": "2026-12-15",
-    "pvpokeFetchedAt": "2026-12-15T14:56:06.832Z",
-    "goHubBuiltAt": "2026-12-13T12:11:02.826Z",
+    "snapshotDate": "2026-12-21",
+    "pvpokeFetchedAt": "2026-12-22T01:59:20.607Z",
+    "goHubBuiltAt": "2026-12-21T22:23:34.835Z",
     "sources": [
       "PvPoke (pvpoke.com)",
       "Pokemon GO Hub (db.pokemongohub.net)",
@@ -35,40 +35,24 @@
     ]
   },
   "changes": {
-    "since": "2026-12-08",
+    "since": "2026-12-15",
     "newKeeps": [
-      "Blastoise",
-      "Wooper (Paldean)",
-      "Ho-Oh",
-      "Sableye",
-      "Tangrowth",
-      "Charjabug",
-      "Rolycoly",
-      "Cetoddle",
-      "Clodsire"
+      "Lugia"
     ],
     "droppedKeeps": [
-      "Shadow Squirtle",
-      "Geodude (Alolan)",
-      "Shadow Graveler",
-      "Shadow Gligar",
-      "Sneasel",
-      "Shroomish",
-      "Breloom",
-      "Shadow Makuhita",
-      "Grumpig",
-      "Shadow Trapinch",
-      "Shadow Vibrava",
-      "Shadow Anorith",
-      "Zorua",
-      "Shadow Pancham",
-      "Clauncher",
-      "Shadow Phantump",
-      "Shadow Stufful",
-      "Bounsweet",
-      "Sandygast",
-      "Pyukumuku",
-      "Flamigo"
+      "Vulpix (Alolan)",
+      "Latias",
+      "Latios",
+      "Garchomp",
+      "Heatran",
+      "Pawniard",
+      "Deino",
+      "Terrakion",
+      "Virizion",
+      "Rillaboom",
+      "Nickit",
+      "Regieleki",
+      "Regidrago"
     ]
   },
   "pokemon": [
@@ -440,11 +424,11 @@
         ]
       },
       "obtainedFrom": [
-        "Raid: Clone Special Raid Day (starts 2026-12-19)"
+        "Raid: Clone Special Raid Day"
       ],
       "sections": {
         "raids": [
-          "Raid: Clone Special Raid Day (starts 2026-12-19)"
+          "Raid: Clone Special Raid Day"
         ]
       }
     },
@@ -528,8 +512,8 @@
         {
           "kind": "pve",
           "type": "fairy",
-          "tier": "SS",
-          "rank": 3,
+          "tier": "S",
+          "rank": 6,
           "via": "Mega Clefable",
           "viaSpecies": "Clefable",
           "mega": true,
@@ -546,17 +530,15 @@
           "kind": "pve",
           "type": "normal",
           "tier": "A",
-          "rank": 10,
+          "rank": 22,
           "via": "Mega Clefable",
           "viaSpecies": "Clefable",
           "mega": true,
           "moveset": [
             "Pound",
-            "Moonblast"
+            "Dazzling Gleam"
           ],
-          "specialMoves": [
-            "Moonblast"
-          ],
+          "specialMoves": [],
           "ivs": "high Attack IV; level it up as far as you can"
         }
       ],
@@ -568,23 +550,23 @@
         },
         "pve": {
           "type": "fairy",
-          "tier": "SS",
-          "rank": 3
+          "tier": "S",
+          "rank": 6
         }
       },
       "tiers": {
         "raid": [
           {
             "type": "fairy",
-            "tier": "SS",
-            "rank": 3,
+            "tier": "S",
+            "rank": 6,
             "via": "Mega Clefable",
             "mega": true
           },
           {
             "type": "normal",
             "tier": "A",
-            "rank": 10,
+            "rank": 22,
             "via": "Mega Clefable",
             "mega": true
           },
@@ -661,88 +643,16 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
         "Egg: 2 km",
         "Event egg 2 km: Daydream Destinations",
-        "Event research: December Community Day 2026",
         "Field Research"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 2 km",
           "Event egg 2 km: Daydream Destinations"
         ],
         "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
-        ]
-      }
-    },
-    {
-      "name": "Vulpix (Alolan)",
-      "speciesId": "vulpix_alolan",
-      "dex": 37,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Great League",
-          "rank": 80,
-          "via": "Ninetales (Alolan)",
-          "moveset": [
-            "Powder Snow",
-            "Weather Ball Ice",
-            "Chilling Water"
-          ],
-          "specialMoves": [
-            "Chilling Water"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pvp",
-          "league": "Ultra League",
-          "rank": 28,
-          "via": "Ninetales (Alolan)",
-          "moveset": [
-            "Powder Snow",
-            "Weather Ball Ice",
-            "Chilling Water"
-          ],
-          "specialMoves": [
-            "Chilling Water"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 28
-        },
-        "pve": null
-      },
-      "tiers": {
-        "raid": [],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
-        "Field Research"
-      ],
-      "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
           "Field Research"
         ]
       }
@@ -1300,9 +1210,13 @@
         "max": []
       },
       "obtainedFrom": [
-        "Field Research"
+        "Field Research",
+        "Raid: 3-Star Raids"
       ],
       "sections": {
+        "raids": [
+          "Raid: 3-Star Raids"
+        ],
         "research": [
           "Field Research"
         ]
@@ -2326,9 +2240,13 @@
         ]
       },
       "obtainedFrom": [
-        "Field Research"
+        "Field Research",
+        "Max Battle: Dynamax Magikarp during Max Monday (starts 2026-12-28)"
       ],
       "sections": {
+        "dynamax": [
+          "Max Battle: Dynamax Magikarp during Max Monday (starts 2026-12-28)"
+        ],
         "research": [
           "Field Research"
         ]
@@ -3060,7 +2978,7 @@
           "kind": "pve",
           "type": "normal",
           "tier": "A",
-          "rank": 19,
+          "rank": 18,
           "via": "Mega Dragonite",
           "viaSpecies": "Dragonite",
           "mega": true,
@@ -3096,7 +3014,7 @@
           {
             "type": "normal",
             "tier": "A",
-            "rank": 19,
+            "rank": 18,
             "via": "Mega Dragonite",
             "mega": true
           },
@@ -3168,6 +3086,21 @@
         },
         {
           "kind": "pve",
+          "type": "normal",
+          "tier": "A",
+          "rank": 17,
+          "via": "Shadow Dragonite",
+          "viaSpecies": "Dragonite",
+          "mega": false,
+          "moveset": [
+            "Dragon Tail",
+            "Hyper Beam"
+          ],
+          "specialMoves": [],
+          "ivs": "high Attack IV; level it up as far as you can"
+        },
+        {
+          "kind": "pve",
           "type": "dragon",
           "tier": "A",
           "rank": 17,
@@ -3180,21 +3113,6 @@
           ],
           "specialMoves": [],
           "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "normal",
-          "tier": "A",
-          "rank": 18,
-          "via": "Shadow Dragonite",
-          "viaSpecies": "Dragonite",
-          "mega": false,
-          "moveset": [
-            "Dragon Tail",
-            "Hyper Beam"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
         }
       ],
       "maxReasons": [],
@@ -3204,7 +3122,7 @@
           "rank": 55
         },
         "pve": {
-          "type": "dragon",
+          "type": "normal",
           "tier": "A",
           "rank": 17
         }
@@ -3212,15 +3130,15 @@
       "tiers": {
         "raid": [
           {
-            "type": "dragon",
+            "type": "normal",
             "tier": "A",
             "rank": 17,
             "via": "Shadow Dragonite"
           },
           {
-            "type": "normal",
+            "type": "dragon",
             "tier": "A",
-            "rank": 18,
+            "rank": 17,
             "via": "Shadow Dragonite"
           },
           {
@@ -3867,7 +3785,7 @@
           "kind": "pve",
           "type": "normal",
           "tier": "A",
-          "rank": 13,
+          "rank": 12,
           "via": "Shadow Ursaluna",
           "viaSpecies": "Ursaluna",
           "mega": false,
@@ -3903,7 +3821,7 @@
         "pve": {
           "type": "normal",
           "tier": "A",
-          "rank": 13
+          "rank": 12
         }
       },
       "tiers": {
@@ -3911,7 +3829,7 @@
           {
             "type": "normal",
             "tier": "A",
-            "rank": 13,
+            "rank": 12,
             "via": "Shadow Ursaluna"
           },
           {
@@ -3968,7 +3886,7 @@
           "kind": "pve",
           "type": "ice",
           "tier": "A",
-          "rank": 15,
+          "rank": 16,
           "via": "Mamoswine",
           "viaSpecies": "Mamoswine",
           "mega": false,
@@ -3989,7 +3907,7 @@
         "pve": {
           "type": "ice",
           "tier": "A",
-          "rank": 15
+          "rank": 16
         }
       },
       "tiers": {
@@ -3997,7 +3915,7 @@
           {
             "type": "ice",
             "tier": "A",
-            "rank": 15,
+            "rank": 16,
             "via": "Mamoswine"
           },
           {
@@ -4032,7 +3950,7 @@
           "kind": "pve",
           "type": "ice",
           "tier": "A",
-          "rank": 15,
+          "rank": 16,
           "via": "Mamoswine",
           "viaSpecies": "Mamoswine",
           "mega": false,
@@ -4053,7 +3971,7 @@
         "pve": {
           "type": "ice",
           "tier": "A",
-          "rank": 15
+          "rank": 16
         }
       },
       "tiers": {
@@ -4061,7 +3979,7 @@
           {
             "type": "ice",
             "tier": "A",
-            "rank": 15,
+            "rank": 16,
             "via": "Mamoswine"
           },
           {
@@ -4372,6 +4290,75 @@
       }
     },
     {
+      "name": "Lugia",
+      "speciesId": "lugia",
+      "dex": 249,
+      "shadow": false,
+      "verdict": "KEEP",
+      "dynamaxVerdict": "KEEP",
+      "reasons": [
+        {
+          "kind": "pvp",
+          "league": "Master League",
+          "rank": 11,
+          "via": "Lugia",
+          "moveset": [
+            "Dragon Tail",
+            "Aeroblast",
+            "Earth Power"
+          ],
+          "specialMoves": [
+            "Aeroblast"
+          ],
+          "ivs": "15/15/15 or close to it"
+        }
+      ],
+      "maxReasons": [],
+      "best": {
+        "pvp": {
+          "league": "Master League",
+          "rank": 11
+        },
+        "pve": {
+          "type": "flying",
+          "tier": "C",
+          "rank": 46
+        }
+      },
+      "tiers": {
+        "raid": [
+          {
+            "type": "flying",
+            "tier": "C",
+            "rank": 46,
+            "via": "Lugia"
+          }
+        ],
+        "max": [
+          {
+            "type": "psychic",
+            "tier": "B",
+            "rank": 14,
+            "via": "Dynamax Lugia"
+          },
+          {
+            "type": "dragon",
+            "tier": "E",
+            "rank": 15,
+            "via": "Dynamax Lugia"
+          }
+        ]
+      },
+      "obtainedFrom": [
+        "Raid: Lugia in 5-star Raid Battles (starts 2026-12-23)"
+      ],
+      "sections": {
+        "raids": [
+          "Raid: Lugia in 5-star Raid Battles (starts 2026-12-23)"
+        ]
+      }
+    },
+    {
       "name": "Ho-Oh",
       "speciesId": "ho_oh",
       "dex": 250,
@@ -4456,11 +4443,13 @@
         ]
       },
       "obtainedFrom": [
-        "Raid: Ho-Oh in 5-star Raid Battles (starts 2026-12-16)"
+        "Raid: 5-Star Raids",
+        "Raid: Ho-Oh in 5-star Raid Battles"
       ],
       "sections": {
         "raids": [
-          "Raid: Ho-Oh in 5-star Raid Battles (starts 2026-12-16)"
+          "Raid: 5-Star Raids",
+          "Raid: Ho-Oh in 5-star Raid Battles"
         ]
       }
     },
@@ -4760,7 +4749,7 @@
           "kind": "pve",
           "type": "fairy",
           "tier": "S",
-          "rank": 4,
+          "rank": 3,
           "via": "Shadow Gardevoir",
           "viaSpecies": "Gardevoir",
           "mega": false,
@@ -4796,7 +4785,7 @@
         "pve": {
           "type": "fairy",
           "tier": "S",
-          "rank": 4
+          "rank": 3
         }
       },
       "tiers": {
@@ -4804,7 +4793,7 @@
           {
             "type": "fairy",
             "tier": "S",
-            "rank": 4,
+            "rank": 3,
             "via": "Shadow Gardevoir"
           },
           {
@@ -4857,7 +4846,7 @@
           "kind": "pve",
           "type": "fairy",
           "tier": "S",
-          "rank": 4,
+          "rank": 3,
           "via": "Shadow Gardevoir",
           "viaSpecies": "Gardevoir",
           "mega": false,
@@ -4893,7 +4882,7 @@
         "pve": {
           "type": "fairy",
           "tier": "S",
-          "rank": 4
+          "rank": 3
         }
       },
       "tiers": {
@@ -4901,7 +4890,7 @@
           {
             "type": "fairy",
             "tier": "S",
-            "rank": 4,
+            "rank": 3,
             "via": "Shadow Gardevoir"
           },
           {
@@ -6169,293 +6158,6 @@
       }
     },
     {
-      "name": "Latias",
-      "speciesId": "latias",
-      "dex": 380,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 73,
-          "via": "Latias",
-          "moveset": [
-            "Dragon Breath",
-            "Aura Sphere",
-            "Mist Ball"
-          ],
-          "specialMoves": [
-            "Mist Ball"
-          ],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "fairy",
-          "tier": "A",
-          "rank": 14,
-          "via": "Mega Latias",
-          "viaSpecies": "Latias",
-          "mega": true,
-          "moveset": [
-            "Charm",
-            "Aura Sphere"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "dragon",
-          "tier": "A",
-          "rank": 26,
-          "via": "Mega Latias",
-          "viaSpecies": "Latias",
-          "mega": true,
-          "moveset": [
-            "Dragon Breath",
-            "Outrage"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [
-        {
-          "kind": "max",
-          "type": "psychic",
-          "tier": "S",
-          "rank": 10,
-          "via": "Dynamax Latias",
-          "moveset": [],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 73
-        },
-        "pve": {
-          "type": "fairy",
-          "tier": "A",
-          "rank": 14
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "fairy",
-            "tier": "A",
-            "rank": 14,
-            "via": "Mega Latias",
-            "mega": true
-          },
-          {
-            "type": "dragon",
-            "tier": "A",
-            "rank": 26,
-            "via": "Mega Latias",
-            "mega": true
-          },
-          {
-            "type": "psychic",
-            "tier": "B",
-            "rank": 17,
-            "via": "Mega Latias",
-            "mega": true
-          },
-          {
-            "type": "fighting",
-            "tier": "C",
-            "rank": 29,
-            "via": "Mega Latias",
-            "mega": true
-          }
-        ],
-        "max": [
-          {
-            "type": "psychic",
-            "tier": "S",
-            "rank": 10,
-            "via": "Dynamax Latias"
-          },
-          {
-            "type": "fairy",
-            "tier": "B",
-            "rank": 5,
-            "via": "Dynamax Latias"
-          },
-          {
-            "type": "dragon",
-            "tier": "C",
-            "rank": 9,
-            "via": "Dynamax Latias"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
-      "name": "Latios",
-      "speciesId": "latios",
-      "dex": 381,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 51,
-          "via": "Latios",
-          "moveset": [
-            "Dragon Breath",
-            "Aura Sphere",
-            "Dragon Claw"
-          ],
-          "specialMoves": [],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "psychic",
-          "tier": "A",
-          "rank": 8,
-          "via": "Mega Latios",
-          "viaSpecies": "Latios",
-          "mega": true,
-          "moveset": [
-            "Zen Headbutt",
-            "Psychic"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "dragon",
-          "tier": "A",
-          "rank": 18,
-          "via": "Mega Latios",
-          "viaSpecies": "Latios",
-          "mega": true,
-          "moveset": [
-            "Dragon Breath",
-            "Dragon Claw"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "grass",
-          "tier": "A",
-          "rank": 23,
-          "via": "Mega Latios",
-          "viaSpecies": "Latios",
-          "mega": true,
-          "moveset": [
-            "Dragon Breath",
-            "Solar Beam"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [
-        {
-          "kind": "max",
-          "type": "psychic",
-          "tier": "SS",
-          "rank": 3,
-          "via": "Dynamax Latios",
-          "moveset": [],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 51
-        },
-        "pve": {
-          "type": "psychic",
-          "tier": "A",
-          "rank": 8
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "psychic",
-            "tier": "A",
-            "rank": 8,
-            "via": "Mega Latios",
-            "mega": true
-          },
-          {
-            "type": "dragon",
-            "tier": "A",
-            "rank": 18,
-            "via": "Mega Latios",
-            "mega": true
-          },
-          {
-            "type": "grass",
-            "tier": "A",
-            "rank": 23,
-            "via": "Mega Latios",
-            "mega": true
-          },
-          {
-            "type": "fighting",
-            "tier": "B",
-            "rank": 14,
-            "via": "Mega Latios",
-            "mega": true
-          }
-        ],
-        "max": [
-          {
-            "type": "psychic",
-            "tier": "SS",
-            "rank": 3,
-            "via": "Dynamax Latios"
-          },
-          {
-            "type": "dragon",
-            "tier": "A",
-            "rank": 5,
-            "via": "Dynamax Latios"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
       "name": "Piplup",
       "speciesId": "piplup",
       "dex": 393,
@@ -6524,21 +6226,11 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Egg: 1 km",
-        "Event research: December Community Day 2026",
-        "Field Research"
+        "Egg: 1 km"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 1 km"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -6957,22 +6649,16 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
         "Egg: 10 km",
         "Event egg 10 km: Daydream Destinations",
-        "Event research: December Community Day 2026",
         "Field Research"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 10 km",
           "Event egg 10 km: Daydream Destinations"
         ],
         "research": [
-          "Event research: December Community Day 2026",
           "Field Research"
         ]
       }
@@ -7068,100 +6754,6 @@
       "sections": {
         "research": [
           "Field Research"
-        ]
-      }
-    },
-    {
-      "name": "Garchomp",
-      "speciesId": "garchomp",
-      "dex": 445,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 38,
-          "via": "Garchomp",
-          "moveset": [
-            "Dragon Tail",
-            "Twister",
-            "Earth Power"
-          ],
-          "specialMoves": [
-            "Earth Power"
-          ],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "ground",
-          "tier": "SS",
-          "rank": 2,
-          "via": "Mega Garchomp",
-          "viaSpecies": "Garchomp",
-          "mega": true,
-          "moveset": [
-            "Mud Shot",
-            "Earth Power"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "dragon",
-          "tier": "SS",
-          "rank": 3,
-          "via": "Mega Garchomp",
-          "viaSpecies": "Garchomp",
-          "mega": true,
-          "moveset": [
-            "Dragon Tail",
-            "Breaking Swipe"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 38
-        },
-        "pve": {
-          "type": "ground",
-          "tier": "SS",
-          "rank": 2
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "ground",
-            "tier": "SS",
-            "rank": 2,
-            "via": "Mega Garchomp",
-            "mega": true
-          },
-          {
-            "type": "dragon",
-            "tier": "SS",
-            "rank": 3,
-            "via": "Mega Garchomp",
-            "mega": true
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 3-Star Raids"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 3-Star Raids"
         ]
       }
     },
@@ -7466,85 +7058,6 @@
       }
     },
     {
-      "name": "Heatran",
-      "speciesId": "heatran",
-      "dex": 485,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 88,
-          "via": "Heatran",
-          "moveset": [
-            "Fire Spin",
-            "Magma Storm",
-            "Earth Power"
-          ],
-          "specialMoves": [
-            "Magma Storm"
-          ],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "fire",
-          "tier": "A",
-          "rank": 24,
-          "via": "Heatran",
-          "viaSpecies": "Heatran",
-          "mega": false,
-          "moveset": [
-            "Fire Spin",
-            "Magma Storm"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 88
-        },
-        "pve": {
-          "type": "fire",
-          "tier": "A",
-          "rank": 24
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "fire",
-            "tier": "A",
-            "rank": 24,
-            "via": "Heatran"
-          },
-          {
-            "type": "bug",
-            "tier": "C",
-            "rank": 48,
-            "via": "Heatran"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
       "name": "Oshawott",
       "speciesId": "oshawott",
       "dex": 501,
@@ -7631,7 +7144,7 @@
           "kind": "pve",
           "type": "normal",
           "tier": "A",
-          "rank": 20,
+          "rank": 19,
           "via": "Gigalith",
           "viaSpecies": "Gigalith",
           "mega": false,
@@ -7677,7 +7190,7 @@
           {
             "type": "normal",
             "tier": "A",
-            "rank": 20,
+            "rank": 19,
             "via": "Gigalith"
           }
         ],
@@ -7806,7 +7319,7 @@
           "kind": "pve",
           "type": "ice",
           "tier": "A",
-          "rank": 16,
+          "rank": 17,
           "via": "Galarian Standard Mode Darmanitan",
           "viaSpecies": "Darmanitan (Galarian)",
           "mega": false,
@@ -7827,7 +7340,7 @@
         "pve": {
           "type": "ice",
           "tier": "A",
-          "rank": 16
+          "rank": 17
         }
       },
       "tiers": {
@@ -7835,7 +7348,7 @@
           {
             "type": "ice",
             "tier": "A",
-            "rank": 16,
+            "rank": 17,
             "via": "Galarian Standard Mode Darmanitan"
           },
           {
@@ -8270,95 +7783,6 @@
       }
     },
     {
-      "name": "Pawniard",
-      "speciesId": "pawniard",
-      "dex": 624,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 53,
-          "via": "Kingambit",
-          "moveset": [
-            "Low Kick",
-            "Kowtow Cleave",
-            "Iron Head"
-          ],
-          "specialMoves": [
-            "Kowtow Cleave"
-          ],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "dark",
-          "tier": "S",
-          "rank": 9,
-          "via": "Kingambit",
-          "viaSpecies": "Kingambit",
-          "mega": false,
-          "moveset": [
-            "Snarl",
-            "Kowtow Cleave"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 53
-        },
-        "pve": {
-          "type": "dark",
-          "tier": "S",
-          "rank": 9
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "dark",
-            "tier": "S",
-            "rank": 9,
-            "via": "Kingambit"
-          },
-          {
-            "type": "steel",
-            "tier": "B",
-            "rank": 33,
-            "via": "Kingambit"
-          },
-          {
-            "type": "bug",
-            "tier": "C",
-            "rank": 42,
-            "via": "Kingambit"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
-        "Field Research"
-      ],
-      "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
-        ]
-      }
-    },
-    {
       "name": "Vullaby",
       "speciesId": "vullaby",
       "dex": 629,
@@ -8398,149 +7822,6 @@
       "sections": {
         "eggs": [
           "Egg: 12 km"
-        ]
-      }
-    },
-    {
-      "name": "Deino",
-      "speciesId": "deino",
-      "dex": 633,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Great League",
-          "rank": 57,
-          "via": "Hydreigon",
-          "moveset": [
-            "Dragon Breath",
-            "Brutal Swing",
-            "Fly"
-          ],
-          "specialMoves": [
-            "Brutal Swing"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pvp",
-          "league": "Ultra League",
-          "rank": 68,
-          "via": "Hydreigon",
-          "moveset": [
-            "Dragon Breath",
-            "Brutal Swing",
-            "Fly"
-          ],
-          "specialMoves": [
-            "Brutal Swing"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 80,
-          "via": "Hydreigon",
-          "moveset": [
-            "Dragon Breath",
-            "Brutal Swing",
-            "Fly"
-          ],
-          "specialMoves": [
-            "Brutal Swing"
-          ],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "dark",
-          "tier": "S",
-          "rank": 15,
-          "via": "Hydreigon",
-          "viaSpecies": "Hydreigon",
-          "mega": false,
-          "moveset": [
-            "Bite",
-            "Brutal Swing"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [
-        {
-          "kind": "max",
-          "type": "dark",
-          "tier": "S",
-          "rank": 2,
-          "via": "Dynamax Hydreigon",
-          "moveset": [],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "best": {
-        "pvp": {
-          "league": "Great League",
-          "rank": 57
-        },
-        "pve": {
-          "type": "dark",
-          "tier": "S",
-          "rank": 15
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "dark",
-            "tier": "S",
-            "rank": 15,
-            "via": "Hydreigon"
-          },
-          {
-            "type": "dragon",
-            "tier": "C",
-            "rank": 50,
-            "via": "Hydreigon"
-          }
-        ],
-        "max": [
-          {
-            "type": "dark",
-            "tier": "S",
-            "rank": 2,
-            "via": "Dynamax Hydreigon"
-          },
-          {
-            "type": "dragon",
-            "tier": "B",
-            "rank": 6,
-            "via": "Dynamax Hydreigon"
-          },
-          {
-            "type": "normal",
-            "tier": "D",
-            "rank": 36,
-            "via": "Dynamax Deino"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
-        "Field Research"
-      ],
-      "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -8741,143 +8022,6 @@
           "Event egg 10 km: Daydream Destinations",
           "Event egg 2 km: Daydream Destinations",
           "Event egg 5 km: Daydream Destinations"
-        ]
-      }
-    },
-    {
-      "name": "Terrakion",
-      "speciesId": "terrakion",
-      "dex": 639,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pve",
-          "type": "fighting",
-          "tier": "A",
-          "rank": 11,
-          "via": "Terrakion",
-          "viaSpecies": "Terrakion",
-          "mega": false,
-          "moveset": [
-            "Double Kick",
-            "Sacred Sword"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "rock",
-          "tier": "A",
-          "rank": 18,
-          "via": "Terrakion",
-          "viaSpecies": "Terrakion",
-          "mega": false,
-          "moveset": [
-            "Smack Down",
-            "Rock Slide"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 156
-        },
-        "pve": {
-          "type": "fighting",
-          "tier": "A",
-          "rank": 11
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "fighting",
-            "tier": "A",
-            "rank": 11,
-            "via": "Terrakion"
-          },
-          {
-            "type": "rock",
-            "tier": "A",
-            "rank": 18,
-            "via": "Terrakion"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
-      "name": "Virizion",
-      "speciesId": "virizion",
-      "dex": 640,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Ultra League",
-          "rank": 7,
-          "via": "Virizion",
-          "moveset": [
-            "Double Kick",
-            "Leaf Blade",
-            "Sacred Sword"
-          ],
-          "specialMoves": [
-            "Sacred Sword"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 7
-        },
-        "pve": {
-          "type": "fighting",
-          "tier": "C",
-          "rank": 48
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "fighting",
-            "tier": "C",
-            "rank": 48,
-            "via": "Virizion"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
         ]
       }
     },
@@ -9546,13 +8690,9 @@
       },
       "obtainedFrom": [
         "Egg: 1 km",
-        "Field Research",
-        "Raid: 1-Star Raids"
+        "Field Research"
       ],
       "sections": {
-        "raids": [
-          "Raid: 1-Star Raids"
-        ],
         "eggs": [
           "Egg: 1 km"
         ],
@@ -10180,130 +9320,11 @@
         ]
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Egg: 1 km",
-        "Event research: December Community Day 2026",
-        "Field Research"
+        "Egg: 1 km"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 1 km"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
-        ]
-      }
-    },
-    {
-      "name": "Rillaboom",
-      "speciesId": "rillaboom",
-      "dex": 812,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Great League",
-          "rank": 26,
-          "via": "Rillaboom",
-          "moveset": [
-            "Scratch",
-            "Drum Beating",
-            "Earth Power"
-          ],
-          "specialMoves": [],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pvp",
-          "league": "Ultra League",
-          "rank": 25,
-          "via": "Rillaboom",
-          "moveset": [
-            "Scratch",
-            "Drum Beating",
-            "Earth Power"
-          ],
-          "specialMoves": [],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pvp",
-          "league": "Master League",
-          "rank": 45,
-          "via": "Rillaboom",
-          "moveset": [
-            "Scratch",
-            "Drum Beating",
-            "Earth Power"
-          ],
-          "specialMoves": [],
-          "ivs": "15/15/15 or close to it"
-        },
-        {
-          "kind": "pve",
-          "type": "grass",
-          "tier": "S",
-          "rank": 14,
-          "via": "Rillaboom",
-          "viaSpecies": "Rillaboom",
-          "mega": false,
-          "moveset": [
-            "Razor Leaf",
-            "Frenzy Plant"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 25
-        },
-        "pve": {
-          "type": "grass",
-          "tier": "S",
-          "rank": 14
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "grass",
-            "tier": "S",
-            "rank": 14,
-            "via": "Rillaboom"
-          }
-        ],
-        "max": [
-          {
-            "type": "grass",
-            "tier": "SS",
-            "rank": 1,
-            "via": "Gigantamax Rillaboom",
-            "gmax": true
-          },
-          {
-            "type": "normal",
-            "tier": "A",
-            "rank": 4,
-            "via": "Dynamax Rillaboom"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Raid: 3-Star Raids"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 3-Star Raids"
         ]
       }
     },
@@ -10375,21 +9396,11 @@
         ]
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Egg: 1 km",
-        "Event research: December Community Day 2026",
-        "Field Research"
+        "Egg: 1 km"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 1 km"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -10472,21 +9483,11 @@
         ]
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Egg: 1 km",
-        "Event research: December Community Day 2026",
-        "Field Research"
+        "Egg: 1 km"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 1 km"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -10639,57 +9640,6 @@
       }
     },
     {
-      "name": "Nickit",
-      "speciesId": "nickit",
-      "dex": 827,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Great League",
-          "rank": 54,
-          "via": "Thievul",
-          "moveset": [
-            "Sucker Punch",
-            "Night Slash",
-            "Icy Wind"
-          ],
-          "specialMoves": [
-            "Icy Wind"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Great League",
-          "rank": 54
-        },
-        "pve": null
-      },
-      "tiers": {
-        "raid": [],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
-        "Field Research"
-      ],
-      "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
-        ]
-      }
-    },
-    {
       "name": "Rolycoly",
       "speciesId": "rolycoly",
       "dex": 837,
@@ -10729,172 +9679,6 @@
       "sections": {
         "raids": [
           "Raid: Winter Holiday 2026 (starts 2026-12-22)"
-        ]
-      }
-    },
-    {
-      "name": "Regieleki",
-      "speciesId": "regieleki",
-      "dex": 894,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pve",
-          "type": "electric",
-          "tier": "S",
-          "rank": 7,
-          "via": "Regieleki",
-          "viaSpecies": "Regieleki",
-          "mega": false,
-          "moveset": [
-            "Lock-On",
-            "Thunder Cage"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "normal",
-          "tier": "A",
-          "rank": 11,
-          "via": "Regieleki",
-          "viaSpecies": "Regieleki",
-          "mega": false,
-          "moveset": [
-            "Lock-On",
-            "Thunder Cage"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 440
-        },
-        "pve": {
-          "type": "electric",
-          "tier": "S",
-          "rank": 7
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "electric",
-            "tier": "S",
-            "rank": 7,
-            "via": "Regieleki"
-          },
-          {
-            "type": "normal",
-            "tier": "A",
-            "rank": 11,
-            "via": "Regieleki"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
-      "name": "Regidrago",
-      "speciesId": "regidrago",
-      "dex": 895,
-      "shadow": false,
-      "verdict": "KEEP",
-      "dynamaxVerdict": "KEEP",
-      "reasons": [
-        {
-          "kind": "pvp",
-          "league": "Ultra League",
-          "rank": 43,
-          "via": "Regidrago",
-          "moveset": [
-            "Dragon Breath",
-            "Dragon Energy",
-            "Vice Grip"
-          ],
-          "specialMoves": [
-            "Dragon Breath",
-            "Dragon Energy"
-          ],
-          "ivs": "low Attack, high Defense/HP (check a PvP IV rank checker)"
-        },
-        {
-          "kind": "pve",
-          "type": "dragon",
-          "tier": "A",
-          "rank": 19,
-          "via": "Regidrago",
-          "viaSpecies": "Regidrago",
-          "mega": false,
-          "moveset": [
-            "Dragon Breath",
-            "Dragon Energy"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 43
-        },
-        "pve": {
-          "type": "dragon",
-          "tier": "A",
-          "rank": 19
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "dragon",
-            "tier": "A",
-            "rank": 19,
-            "via": "Regidrago"
-          }
-        ],
-        "max": [
-          {
-            "type": "dark",
-            "tier": "C",
-            "rank": 9,
-            "via": "Dynamax Regidrago"
-          },
-          {
-            "type": "dragon",
-            "tier": "D",
-            "rank": 11,
-            "via": "Dynamax Regidrago"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
         ]
       }
     },
@@ -11154,23 +9938,13 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
         "Egg: 10 km",
-        "Event egg 10 km: Daydream Destinations",
-        "Event research: December Community Day 2026",
-        "Field Research"
+        "Event egg 10 km: Daydream Destinations"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "eggs": [
           "Egg: 10 km",
           "Event egg 10 km: Daydream Destinations"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -11419,27 +10193,13 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
         "Egg: 10 km",
-        "Event egg 10 km: Daydream Destinations",
-        "Event research: December Community Day 2026",
-        "Field Research",
-        "Raid: 1-Star Raids"
+        "Event egg 10 km: Daydream Destinations"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "raids": [
-          "Raid: 1-Star Raids"
-        ],
         "eggs": [
           "Egg: 10 km",
           "Event egg 10 km: Daydream Destinations"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
         ]
       }
     },
@@ -11589,11 +10349,11 @@
         ]
       },
       "obtainedFrom": [
-        "Raid: Clone Special Raid Day (starts 2026-12-19)"
+        "Raid: Clone Special Raid Day"
       ],
       "sections": {
         "raids": [
-          "Raid: Clone Special Raid Day (starts 2026-12-19)"
+          "Raid: Clone Special Raid Day"
         ]
       }
     },
@@ -11833,11 +10593,11 @@
         ]
       },
       "obtainedFrom": [
-        "Raid: Clone Special Raid Day (starts 2026-12-19)"
+        "Raid: Clone Special Raid Day"
       ],
       "sections": {
         "raids": [
-          "Raid: Clone Special Raid Day (starts 2026-12-19)"
+          "Raid: Clone Special Raid Day"
         ]
       }
     },
@@ -11975,213 +10735,11 @@
         "max": []
       },
       "obtainedFrom": [
-        "Raid: Clone Special Raid Day (starts 2026-12-19)"
+        "Raid: Clone Special Raid Day"
       ],
       "sections": {
         "raids": [
-          "Raid: Clone Special Raid Day (starts 2026-12-19)"
-        ]
-      }
-    },
-    {
-      "name": "Raichu",
-      "speciesId": "raichu",
-      "dex": 26,
-      "shadow": false,
-      "verdict": "KEEP_ONE",
-      "dynamaxVerdict": "KEEP_ONE",
-      "reasons": [
-        {
-          "kind": "pve",
-          "type": "electric",
-          "tier": "SS",
-          "rank": 3,
-          "via": "Mega Raichu Y",
-          "viaSpecies": "Raichu",
-          "mega": true,
-          "moveset": [
-            "Thunder Shock",
-            "Wild Charge"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Great League",
-          "rank": 221
-        },
-        "pve": {
-          "type": "electric",
-          "tier": "SS",
-          "rank": 3
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "electric",
-            "tier": "SS",
-            "rank": 3,
-            "via": "Mega Raichu Y",
-            "mega": true
-          },
-          {
-            "type": "fairy",
-            "tier": "B",
-            "rank": 25,
-            "via": "Mega Raichu Y",
-            "mega": true
-          },
-          {
-            "type": "normal",
-            "tier": "B",
-            "rank": 37,
-            "via": "Mega Raichu Y",
-            "mega": true
-          },
-          {
-            "type": "grass",
-            "tier": "B",
-            "rank": 48,
-            "via": "Mega Raichu Y",
-            "mega": true
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 3-Star Raids"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 3-Star Raids"
-        ]
-      }
-    },
-    {
-      "name": "Gengar",
-      "speciesId": "gengar",
-      "dex": 94,
-      "shadow": false,
-      "verdict": "KEEP_ONE",
-      "dynamaxVerdict": "KEEP_ONE",
-      "reasons": [
-        {
-          "kind": "pve",
-          "type": "poison",
-          "tier": "SS",
-          "rank": 1,
-          "via": "Mega Gengar",
-          "viaSpecies": "Gengar",
-          "mega": true,
-          "moveset": [
-            "Lick",
-            "Sludge Bomb"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "ghost",
-          "tier": "SS",
-          "rank": 3,
-          "via": "Mega Gengar",
-          "viaSpecies": "Gengar",
-          "mega": true,
-          "moveset": [
-            "Lick",
-            "Shadow Ball"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        },
-        {
-          "kind": "pve",
-          "type": "dark",
-          "tier": "SS",
-          "rank": 4,
-          "via": "Mega Gengar",
-          "viaSpecies": "Gengar",
-          "mega": true,
-          "moveset": [
-            "Sucker Punch",
-            "Shadow Ball"
-          ],
-          "specialMoves": [],
-          "ivs": "high Attack IV; level it up as far as you can"
-        }
-      ],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 488
-        },
-        "pve": {
-          "type": "poison",
-          "tier": "SS",
-          "rank": 1
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "poison",
-            "tier": "SS",
-            "rank": 1,
-            "via": "Mega Gengar",
-            "mega": true
-          },
-          {
-            "type": "ghost",
-            "tier": "SS",
-            "rank": 3,
-            "via": "Mega Gengar",
-            "mega": true
-          },
-          {
-            "type": "dark",
-            "tier": "SS",
-            "rank": 4,
-            "via": "Mega Gengar",
-            "mega": true
-          },
-          {
-            "type": "psychic",
-            "tier": "B",
-            "rank": 25,
-            "via": "Mega Gengar",
-            "mega": true
-          }
-        ],
-        "max": [
-          {
-            "type": "ghost",
-            "tier": "SS",
-            "rank": 1,
-            "via": "Gigantamax Gengar",
-            "gmax": true
-          },
-          {
-            "type": "dark",
-            "tier": "A",
-            "rank": 5,
-            "via": "Dynamax Gengar"
-          }
-        ]
-      },
-      "obtainedFrom": [
-        "Raid: Mega Gengar in Mega Raids",
-        "Raid: Mega Raids"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: Mega Gengar in Mega Raids",
-          "Raid: Mega Raids"
+          "Raid: Clone Special Raid Day"
         ]
       }
     },
@@ -12407,11 +10965,13 @@
         "max": []
       },
       "obtainedFrom": [
-        "Raid: Mega Skarmory in Mega Raids (starts 2026-12-16)"
+        "Raid: Mega Raids",
+        "Raid: Mega Skarmory in Mega Raids"
       ],
       "sections": {
         "raids": [
-          "Raid: Mega Skarmory in Mega Raids (starts 2026-12-16)"
+          "Raid: Mega Raids",
+          "Raid: Mega Skarmory in Mega Raids"
         ]
       }
     },
@@ -13007,15 +11567,17 @@
           "kind": "pve",
           "type": "ice",
           "tier": "A",
-          "rank": 17,
+          "rank": 15,
           "via": "Mega Glalie",
           "viaSpecies": "Glalie",
           "mega": true,
           "moveset": [
-            "Frost Breath",
-            "Avalanche"
+            "Powder Snow",
+            "Ice Beam"
           ],
-          "specialMoves": [],
+          "specialMoves": [
+            "Ice Beam"
+          ],
           "ivs": "high Attack IV; level it up as far as you can"
         }
       ],
@@ -13028,7 +11590,7 @@
         "pve": {
           "type": "ice",
           "tier": "A",
-          "rank": 17
+          "rank": 15
         }
       },
       "tiers": {
@@ -13036,7 +11598,7 @@
           {
             "type": "ice",
             "tier": "A",
-            "rank": 17,
+            "rank": 15,
             "via": "Mega Glalie",
             "mega": true
           }
@@ -13049,6 +11611,65 @@
       "sections": {
         "research": [
           "Field Research"
+        ]
+      }
+    },
+    {
+      "name": "Glalie",
+      "speciesId": "glalie",
+      "dex": 362,
+      "shadow": false,
+      "verdict": "KEEP_ONE",
+      "dynamaxVerdict": "KEEP_ONE",
+      "reasons": [
+        {
+          "kind": "pve",
+          "type": "ice",
+          "tier": "A",
+          "rank": 15,
+          "via": "Mega Glalie",
+          "viaSpecies": "Glalie",
+          "mega": true,
+          "moveset": [
+            "Powder Snow",
+            "Ice Beam"
+          ],
+          "specialMoves": [
+            "Ice Beam"
+          ],
+          "ivs": "high Attack IV; level it up as far as you can"
+        }
+      ],
+      "maxReasons": [],
+      "best": {
+        "pvp": {
+          "league": "Ultra League",
+          "rank": 415
+        },
+        "pve": {
+          "type": "ice",
+          "tier": "A",
+          "rank": 15
+        }
+      },
+      "tiers": {
+        "raid": [
+          {
+            "type": "ice",
+            "tier": "A",
+            "rank": 15,
+            "via": "Mega Glalie",
+            "mega": true
+          }
+        ],
+        "max": []
+      },
+      "obtainedFrom": [
+        "Raid: Mega Glalie in Mega Raids (starts 2026-12-23)"
+      ],
+      "sections": {
+        "raids": [
+          "Raid: Mega Glalie in Mega Raids (starts 2026-12-23)"
         ]
       }
     },
@@ -13174,13 +11795,9 @@
         "max": []
       },
       "obtainedFrom": [
-        "Field Research",
-        "Raid: 1-Star Raids"
+        "Field Research"
       ],
       "sections": {
-        "raids": [
-          "Raid: 1-Star Raids"
-        ],
         "research": [
           "Field Research"
         ]
@@ -13667,13 +12284,11 @@
         ]
       },
       "obtainedFrom": [
-        "Max Battle: Daydream Destinations",
-        "Max Battle: Dynamax Alolan Sandshrew during Max Monday (starts 2026-12-21)"
+        "Max Battle: Daydream Destinations"
       ],
       "sections": {
         "dynamax": [
-          "Max Battle: Daydream Destinations",
-          "Max Battle: Dynamax Alolan Sandshrew during Max Monday (starts 2026-12-21)"
+          "Max Battle: Daydream Destinations"
         ]
       }
     },
@@ -14040,9 +12655,13 @@
       "obtainedFrom": [
         "Egg: 7 km",
         "Event egg 7 km: Daydream Destinations",
-        "Field Research"
+        "Field Research",
+        "Raid: 1-Star Raids"
       ],
       "sections": {
+        "raids": [
+          "Raid: 1-Star Raids"
+        ],
         "eggs": [
           "Egg: 7 km",
           "Event egg 7 km: Daydream Destinations"
@@ -14249,6 +12868,52 @@
       "sections": {
         "rocket": [
           "Team Rocket: Rock-type Male Grunt"
+        ]
+      }
+    },
+    {
+      "name": "Golem (Alolan)",
+      "speciesId": "golem_alolan",
+      "dex": 76,
+      "shadow": false,
+      "verdict": "TRASH",
+      "dynamaxVerdict": "TRASH",
+      "reasons": [],
+      "maxReasons": [],
+      "best": {
+        "pvp": {
+          "league": "Master League",
+          "rank": 287
+        },
+        "pve": {
+          "type": "electric",
+          "tier": "B",
+          "rank": 42
+        }
+      },
+      "tiers": {
+        "raid": [
+          {
+            "type": "electric",
+            "tier": "B",
+            "rank": 42,
+            "via": "Alolan Golem"
+          },
+          {
+            "type": "rock",
+            "tier": "B",
+            "rank": 44,
+            "via": "Alolan Golem"
+          }
+        ],
+        "max": []
+      },
+      "obtainedFrom": [
+        "Raid: 3-Star Raids"
+      ],
+      "sections": {
+        "raids": [
+          "Raid: 3-Star Raids"
         ]
       }
     },
@@ -14632,9 +13297,13 @@
         "max": []
       },
       "obtainedFrom": [
-        "Field Research"
+        "Field Research",
+        "Raid: 3-Star Raids"
       ],
       "sections": {
+        "raids": [
+          "Raid: 3-Star Raids"
+        ],
         "research": [
           "Field Research"
         ]
@@ -15050,11 +13719,11 @@
         "max": []
       },
       "obtainedFrom": [
-        "Raid: Clone Special Raid Day (starts 2026-12-19)"
+        "Raid: Clone Special Raid Day"
       ],
       "sections": {
         "raids": [
-          "Raid: Clone Special Raid Day (starts 2026-12-19)"
+          "Raid: Clone Special Raid Day"
         ]
       }
     },
@@ -15564,10 +14233,12 @@
       },
       "obtainedFrom": [
         "Event research: Winter Holiday 2026 (starts 2026-12-22)",
+        "Spotlight Hour: Delibird Spotlight Hour (starts 2026-12-24)",
         "Wild: Winter Holiday 2026 (starts 2026-12-22)"
       ],
       "sections": {
         "wild": [
+          "Spotlight Hour: Delibird Spotlight Hour (starts 2026-12-24)",
           "Wild: Winter Holiday 2026 (starts 2026-12-22)"
         ],
         "research": [
@@ -17099,6 +15770,35 @@
       }
     },
     {
+      "name": "Bronzor",
+      "speciesId": "bronzor",
+      "dex": 436,
+      "shadow": false,
+      "verdict": "TRASH",
+      "dynamaxVerdict": "TRASH",
+      "reasons": [],
+      "maxReasons": [],
+      "best": {
+        "pvp": {
+          "league": "Ultra League",
+          "rank": 175
+        },
+        "pve": null
+      },
+      "tiers": {
+        "raid": [],
+        "max": []
+      },
+      "obtainedFrom": [
+        "Raid: 1-Star Raids"
+      ],
+      "sections": {
+        "raids": [
+          "Raid: 1-Star Raids"
+        ]
+      }
+    },
+    {
       "name": "Happiny",
       "speciesId": "happiny",
       "dex": 440,
@@ -17858,52 +16558,6 @@
       }
     },
     {
-      "name": "Zorua",
-      "speciesId": "zorua",
-      "dex": 570,
-      "shadow": false,
-      "verdict": "TRASH",
-      "dynamaxVerdict": "TRASH",
-      "reasons": [],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 581
-        },
-        "pve": {
-          "type": "dark",
-          "tier": "B",
-          "rank": 42
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "dark",
-            "tier": "B",
-            "rank": 42,
-            "via": "Zoroark"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
-        "Field Research"
-      ],
-      "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
-        "research": [
-          "Event research: December Community Day 2026",
-          "Field Research"
-        ]
-      }
-    },
-    {
       "name": "Minccino",
       "speciesId": "minccino",
       "dex": 572,
@@ -18238,48 +16892,6 @@
       }
     },
     {
-      "name": "Cobalion",
-      "speciesId": "cobalion",
-      "dex": 638,
-      "shadow": false,
-      "verdict": "TRASH",
-      "dynamaxVerdict": "TRASH",
-      "reasons": [],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Ultra League",
-          "rank": 124
-        },
-        "pve": {
-          "type": "fighting",
-          "tier": "C",
-          "rank": 46
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "fighting",
-            "tier": "C",
-            "rank": 46,
-            "via": "Cobalion"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Raid: 5-Star Raids",
-        "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-      ],
-      "sections": {
-        "raids": [
-          "Raid: 5-Star Raids",
-          "Raid: Pokémon Champions Celebration 5-star Raid Battles"
-        ]
-      }
-    },
-    {
       "name": "Litleo",
       "speciesId": "litleo",
       "dex": 667,
@@ -18479,6 +17091,35 @@
       "name": "Helioptile",
       "speciesId": "helioptile",
       "dex": 694,
+      "shadow": false,
+      "verdict": "TRASH",
+      "dynamaxVerdict": "TRASH",
+      "reasons": [],
+      "maxReasons": [],
+      "best": {
+        "pvp": {
+          "league": "Ultra League",
+          "rank": 662
+        },
+        "pve": null
+      },
+      "tiers": {
+        "raid": [],
+        "max": []
+      },
+      "obtainedFrom": [
+        "Raid: 1-Star Raids"
+      ],
+      "sections": {
+        "raids": [
+          "Raid: 1-Star Raids"
+        ]
+      }
+    },
+    {
+      "name": "Helioptile",
+      "speciesId": "helioptile",
+      "dex": 694,
       "shadow": true,
       "verdict": "TRASH",
       "dynamaxVerdict": "TRASH",
@@ -18537,10 +17178,12 @@
       },
       "obtainedFrom": [
         "Field Research",
+        "Raid: 1-Star Raids",
         "Raid: Winter Holiday 2026 (starts 2026-12-22)"
       ],
       "sections": {
         "raids": [
+          "Raid: 1-Star Raids",
           "Raid: Winter Holiday 2026 (starts 2026-12-22)"
         ],
         "research": [
@@ -18591,46 +17234,6 @@
       "sections": {
         "rocket": [
           "Team Rocket: Grass-type Male Grunt"
-        ]
-      }
-    },
-    {
-      "name": "Bergmite",
-      "speciesId": "bergmite",
-      "dex": 712,
-      "shadow": false,
-      "verdict": "TRASH",
-      "dynamaxVerdict": "TRASH",
-      "reasons": [],
-      "maxReasons": [],
-      "best": {
-        "pvp": {
-          "league": "Master League",
-          "rank": 141
-        },
-        "pve": {
-          "type": "ice",
-          "tier": "B",
-          "rank": 36
-        }
-      },
-      "tiers": {
-        "raid": [
-          {
-            "type": "ice",
-            "tier": "B",
-            "rank": 36,
-            "via": "Avalugg"
-          }
-        ],
-        "max": []
-      },
-      "obtainedFrom": [
-        "Spotlight Hour: Bergmite Spotlight Hour (starts 2026-12-17)"
-      ],
-      "sections": {
-        "wild": [
-          "Spotlight Hour: Bergmite Spotlight Hour (starts 2026-12-17)"
         ]
       }
     },
@@ -19340,16 +17943,10 @@
         "max": []
       },
       "obtainedFrom": [
-        "Community Day: December Community Day 2026",
-        "Event research: December Community Day 2026",
         "Field Research"
       ],
       "sections": {
-        "wild": [
-          "Community Day: December Community Day 2026"
-        ],
         "research": [
-          "Event research: December Community Day 2026",
           "Field Research"
         ]
       }
@@ -19615,9 +18212,7 @@
       }
     }
   ],
-  "unmatched": [
-    "Minior (Meteor Form)"
-  ],
+  "unmatched": [],
   "unmatchedGoHub": [],
   "knownAnswerMismatches": []
 }

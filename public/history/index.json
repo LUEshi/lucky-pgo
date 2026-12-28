@@ -1,7 +1,11 @@
 {
-  "generatedAt": "2026-12-27T15:23:02.354Z",
+  "generatedAt": "2026-12-28T19:03:44.476Z",
   "keepDays": 7,
   "snapshots": [
+    {
+      "date": "2026-12-28",
+      "path": "history/2026-12-28.json"
+    },
     {
       "date": "2026-12-27",
       "path": "history/2026-12-27.json"
@@ -21,10 +25,6 @@
     {
       "date": "2026-12-23",
       "path": "history/2026-12-23.json"
-    },
-    {
-      "date": "2026-12-22",
-      "path": "history/2026-12-22.json"
     }
   ]
 }

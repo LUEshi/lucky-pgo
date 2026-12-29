@@ -1,219 +1,9 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T15:49:35.335Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T16:33:47.842Z",
   "source": "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data",
   "data": {
     "events": [
-      {
-        "eventID": "choose-your-path-daydream-destinations-2026-12-15",
-        "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-        "eventType": "choose-your-path",
-        "heading": "Choose Your Path",
-        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false,
-            "eventResearch": [
-              {
-                "task": "Make 5 Nice Throws",
-                "rewards": [
-                  {
-                    "name": "×1",
-                    "canBeShiny": false
-                  }
-                ]
-              },
-              {
-                "task": "Explore 1 km",
-                "rewards": [
-                  {
-                    "name": "×1",
-                    "canBeShiny": false
-                  }
-                ]
-              },
-              {
-                "task": "Defeat a Team GO Rocket Grunt",
-                "rewards": [
-                  {
-                    "name": "×1",
-                    "canBeShiny": false
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      },
-      {
-        "eventID": "max-mondays-2026-12-21",
-        "name": "Dynamax Alolan Sandshrew during Max Monday",
-        "eventType": "max-mondays",
-        "heading": "Max Mondays",
-        "link": "https://leekduck.com/events/max-mondays-2026-12-21/",
-        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-        "start": null,
-        "end": null,
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
-        "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-        "eventType": "go-battle-league",
-        "heading": "GO Battle League",
-        "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-        "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-        "start": "2026-12-15T21:00:00.000Z",
-        "end": "2026-12-22T21:00:00.000Z",
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
-        "name": "Ho-Oh in 5-star Raid Battles",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
-        "extraData": {
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Ho-Oh",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-                "canBeShiny": true
-              }
-            ],
-            "shinies": [
-              {
-                "name": "Ho-Oh",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "mega-skarmory-in-mega-raids-december-2026",
-        "name": "Mega Skarmory in Mega Raids",
-        "eventType": "raid-battles",
-        "heading": "Raid Battles",
-        "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-        "start": "2026-12-16T06:00:00.000",
-        "end": "2026-12-22T22:00:00.000",
-        "extraData": {
-          "raidbattles": {
-            "bosses": [
-              {
-                "name": "Mega Skarmory",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
-                "canBeShiny": true
-              }
-            ],
-            "shinies": [
-              {
-                "name": "Skarmory",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png"
-              },
-              {
-                "name": "Mega Skarmory",
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20Skarmory.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "raidhour20261223",
-        "name": "Lugia Raid Hour",
-        "eventType": "raid-hour",
-        "heading": "Raid Hour",
-        "link": "https://leekduck.com/events/raidhour20261223/",
-        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-        "start": "2026-12-23T18:00:00.000",
-        "end": "2026-12-23T19:00:00.000",
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
-      {
-        "eventID": "pokemonspotlighthour2026-12-24",
-        "name": "Delibird Spotlight Hour",
-        "eventType": "pokemon-spotlight-hour",
-        "heading": "Pokémon Spotlight Hour",
-        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-        "start": "2026-12-24T18:00:00.000",
-        "end": "2026-12-24T19:00:00.000",
-        "extraData": {
-          "spotlight": {
-            "name": "Delibird",
-            "canBeShiny": true,
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-            "bonus": "2× Catch XP",
-            "list": [
-              {
-                "name": "Delibird",
-                "canBeShiny": true,
-                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png"
-              }
-            ]
-          },
-          "generic": {
-            "hasSpawns": true,
-            "hasFieldResearchTasks": false,
-            "spawns": [
-              {
-                "name": "Delibird",
-                "canBeShiny": true
-              }
-            ]
-          }
-        }
-      },
-      {
-        "eventID": "chingling-hatch-day-2026",
-        "name": "Chingling Hatch Day",
-        "eventType": "event",
-        "heading": "Event",
-        "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
-        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-        "start": "2026-12-26T11:00:00.000",
-        "end": "2026-12-26T17:00:00.000",
-        "extraData": {
-          "generic": {
-            "hasSpawns": false,
-            "hasFieldResearchTasks": false
-          }
-        }
-      },
       {
         "eventID": "winter-holiday-2026",
         "name": "Winter Holiday 2026",
@@ -4472,13 +4262,13 @@
         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png"
       },
       {
-        "name": "Ho-Oh",
+        "name": "Lugia",
         "tier": "5-Star Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "fire",
-            "image": "https://leekduck.com/assets/img/types/fire.png"
+            "name": "psychic",
+            "image": "https://leekduck.com/assets/img/types/psychic.png"
           },
           {
             "name": "flying",
@@ -4487,61 +4277,49 @@
         ],
         "combatPower": {
           "normal": {
-            "min": 2119,
-            "max": 2207
+            "min": 2028,
+            "max": 2115
           },
           "boosted": {
-            "min": 2649,
-            "max": 2759
+            "min": 2535,
+            "max": 2645
           }
         },
         "boostedWeather": [
-          {
-            "name": "sunny",
-            "image": "https://leekduck.com/assets/img/weather/sunny.png"
-          },
           {
             "name": "windy",
             "image": "https://leekduck.com/assets/img/weather/windy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png"
       },
       {
-        "name": "Mega Skarmory",
+        "name": "Mega Glalie",
         "tier": "Mega Raids",
         "canBeShiny": true,
         "types": [
           {
-            "name": "steel",
-            "image": "https://leekduck.com/assets/img/types/steel.png"
-          },
-          {
-            "name": "flying",
-            "image": "https://leekduck.com/assets/img/types/flying.png"
+            "name": "ice",
+            "image": "https://leekduck.com/assets/img/types/ice.png"
           }
         ],
         "combatPower": {
           "normal": {
-            "min": 1139,
-            "max": 1204
+            "min": 1138,
+            "max": 1203
           },
           "boosted": {
-            "min": 1424,
-            "max": 1506
+            "min": 1423,
+            "max": 1504
           }
         },
         "boostedWeather": [
           {
             "name": "snow",
             "image": "https://leekduck.com/assets/img/weather/snowy.png"
-          },
-          {
-            "name": "windy",
-            "image": "https://leekduck.com/assets/img/weather/windy.png"
           }
         ],
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png"
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png"
       },
       {
         "name": "Shadow Dratini",
@@ -4773,6 +4551,48 @@
       }
     ],
     "research": [
+      {
+        "text": "<span>Make 5 Curveball Throws</span>",
+        "rewards": [
+          {
+            "name": "Abra",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm63.icon.png",
+            "canBeShiny": false,
+            "combatPower": {
+              "min": 534,
+              "max": 575
+            }
+          }
+        ]
+      },
+      {
+        "text": "<span>Spin 5 PokéStops or Gyms</span>",
+        "rewards": [
+          {
+            "name": "Aipom",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm190.icon.png",
+            "canBeShiny": false,
+            "combatPower": {
+              "min": 539,
+              "max": 578
+            }
+          }
+        ]
+      },
+      {
+        "text": "<span>Use 5 Berries to help catch Pokémon</span>",
+        "rewards": [
+          {
+            "name": "Popplio",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+            "canBeShiny": false,
+            "combatPower": {
+              "min": 448,
+              "max": 483
+            }
+          }
+        ]
+      },
       {
         "text": "<span>Catch 10 Ice-type Pokémon</span>",
         "rewards": [

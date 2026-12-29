@@ -1,35 +1,31 @@
-# Keep or Trash — week of 2026-12-22
+# Keep or Trash — week of 2026-12-29
 
 Rules v5: keep if top 100 in any PvPoke league, or SS/S/A tier in any Pokemon GO Hub attacker type list. Otherwise trash.
-Data: snapshot 2026-12-21, PvPoke rankings fetched 2026-12-22, GO Hub built 2026-12-21.
+Data: snapshot 2026-12-28, PvPoke rankings fetched 2026-12-29, GO Hub built 2026-12-25.
 
 ## Changes since last week
 
-- 🆕 keep: Lugia
-- no longer a keep / not available: Vulpix (Alolan)
-- no longer a keep / not available: Latias
-- no longer a keep / not available: Latios
-- no longer a keep / not available: Garchomp
-- no longer a keep / not available: Heatran
-- no longer a keep / not available: Pawniard
-- no longer a keep / not available: Deino
-- no longer a keep / not available: Terrakion
-- no longer a keep / not available: Virizion
-- no longer a keep / not available: Rillaboom
-- no longer a keep / not available: Nickit
-- no longer a keep / not available: Regieleki
-- no longer a keep / not available: Regidrago
+- 🆕 keep: Vulpix (Alolan)
+- 🆕 keep: Cleffa
+- 🆕 keep: Togepi
+- 🆕 keep: Budew
+- 🆕 keep: Mantyke
+- 🆕 keep: Thundurus (Therian)
+- 🆕 keep: Landorus (Therian)
+- no longer a keep / not available: Blastoise
+- no longer a keep / not available: Tangela
+- no longer a keep / not available: Wooper (Paldean)
+- no longer a keep / not available: Ho-Oh
 
-**In this report:** Wild 5 · Dynamax (Max Battles) 6 · Raids 29 · Eggs 72 · Research 161 · Team Rocket 90
+**In this report:** Wild 3 · Dynamax (Max Battles) 6 · Raids 23 · Eggs 82 · Research 167 · Team Rocket 90
 
-## Wild — 2 keep · 0 keep one · 3 trash
+## Wild — 0 keep · 1 keep one · 2 trash
 
-**Keep**
+**Keep one** — for Mega Evolution only: keep your single best (high Attack IV), trash the rest
 
-- **Tangela** — Grass attacker, A tier #32 as Tangrowth _(Winter Holiday 2026 (starts 2026-12-22))_
-- **Wooper (Paldean)** — Great League #12 as Clodsire _(Winter Holiday 2026 (starts 2026-12-22))_
+- **Treecko** — Grass attacker, SS tier #1 as Mega Sceptile (Mega); Bug attacker, A tier #18 as Mega Sceptile (Mega); Dragon attacker, A tier #29 as Mega Sceptile (Mega) _(Treecko Community Day Classic (starts 2027-01-02))_
 
-**Trash:** Delibird, Vanillite, Cryogonal
+**Trash:** Plusle, Minun
 
 ## Dynamax (Max Battles) — 2 keep · 0 keep one · 4 trash
 
@@ -37,7 +33,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 
 **Keep**
 
-- **Magikarp** — Raid: Water S #7 (Mega Gyarados), Dark A #17 (Mega Gyarados), Dragon B #41 (Mega Gyarados) · Max: Water B #6 (Dynamax Gyarados), Dark B #6 (Dynamax Gyarados), Dragon D #12 (Dynamax Gyarados)
+- **Roggenrola** — Raid: Rock A #14 (Gigalith), Normal A #19 (Gigalith) · Max: Rock S #2 (Dynamax Gigalith), Normal A #7 (Dynamax Gigalith), Ground B #6 (Dynamax Gigalith)
 - **Inteleon** — Raid: Water A #17 (Inteleon), Normal B #29 (Inteleon) · Max: Water SS #1 (Gigantamax Inteleon, Gigantamax only), Normal S #3 (Dynamax Inteleon)
 
 **Trash**
@@ -47,35 +43,32 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Corphish** — Raid: not ranked · Max: not ranked
 - **Toxtricity** — Raid: Electric B #45 (Toxtricity (Low Key Form)) · Max: Electric SS #1 (Gigantamax Toxtricity, Gigantamax only), Poison A #2 (Dynamax Toxtricity (Amped Form))
 
-## Raids — 13 keep · 5 keep one · 11 trash
+## Raids — 12 keep · 3 keep one · 8 trash
 
 **Keep**
 
-- **Blastoise** — Great League #59 as Blastoise — needs Hydro Cannon (Elite TM/legacy); Ultra League #60 as Blastoise — needs Hydro Cannon (Elite TM/legacy); Water attacker, S tier #5 as Mega Blastoise (Mega) _(Clone Special Raid Day)_
-- **Magneton** — Electric attacker, A tier #27 as Magnezone _(3-Star Raids)_
 - **Shadow Onix** — Ultra League #59 as Steelix _(3-Star Raids)_
 - **Shadow Lapras** — Great League #74 as Lapras — needs Ice Beam (Elite TM/legacy); Ultra League #32 as Lapras — needs Ice Beam (Elite TM/legacy) _(3-Star Raids)_
 - **Shadow Dratini** — Great League #68 as Dragonair; Master League #55 as Dragonite; Normal attacker, A tier #17 as Shadow Dragonite; Dragon attacker, A tier #17 as Shadow Dragonite _(1-Star Raids)_
-- **Lugia** — Master League #11 as Lugia — needs Aeroblast (Elite TM/legacy) _(Lugia in 5-star Raid Battles (starts 2026-12-23))_
-- **Ho-Oh** — Master League #20 as Ho-Oh — needs Sacred Fire (Elite TM/legacy) _(5-Star Raids, Ho-Oh in 5-star Raid Battles)_
-- **Tangrowth** — Grass attacker, A tier #32 as Tangrowth _(Winter Holiday 2026 (starts 2026-12-22))_
+- **Lugia** — Master League #11 as Lugia — needs Aeroblast (Elite TM/legacy) _(5-Star Raids, Lugia in 5-star Raid Battles)_
+- **Tangrowth** — Grass attacker, A tier #32 as Tangrowth _(3-Star Raids)_
 - **Shadow Dialga** — Master League #46 as Dialga; Dragon attacker, S tier #11 as Shadow Dialga; Steel attacker, A tier #7 as Shadow Dialga _(5-Star Raids, Shadow Dialga in Shadow Raids)_
+- **Thundurus (Therian)** — Electric attacker, S tier #13 as Thundurus (Therian Forme) _(Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles (starts 2026-12-30))_
+- **Landorus (Therian)** — Master League #21 as Landorus (Therian) — needs Sandsear Storm (Elite TM/legacy); Ground attacker, S tier #5 as Landorus (Therian Forme) _(Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles (starts 2026-12-30))_
 - **Shadow Inkay** — Great League #37 as Malamar; Ultra League #70 as Malamar _(1-Star Raids)_
-- **Charjabug** — Great League #40 as Charjabug — needs Volt Switch (Elite TM/legacy); Bug attacker, A tier #19 as Vikavolt _(Winter Holiday 2026 (starts 2026-12-22))_
-- **Rolycoly** — Ultra League #87 as Coalossal _(Winter Holiday 2026 (starts 2026-12-22))_
-- **Clodsire** — Great League #12 as Clodsire _(Winter Holiday 2026 (starts 2026-12-22))_
+- **Charjabug** — Great League #40 as Charjabug — needs Volt Switch (Elite TM/legacy); Bug attacker, A tier #19 as Vikavolt _(3-Star Raids)_
+- **Rolycoly** — Ultra League #87 as Coalossal _(1-Star Raids)_
+- **Clodsire** — Great League #12 as Clodsire _(3-Star Raids)_
 
 **Keep one** — for Mega Evolution only: keep your single best (high Attack IV), trash the rest
 
-- **Venusaur** — Grass attacker, S tier #4 as Mega Venusaur (Mega) _(Clone Special Raid Day)_
-- **Charizard** — Fire attacker, SS tier #3 as Mega Charizard Y (Mega); Flying attacker, A tier #10 as Mega Charizard Y (Mega) _(Clone Special Raid Day)_
-- **Pikachu** — Electric attacker, SS tier #3 as Mega Raichu Y (Mega) _(Clone Special Raid Day)_
-- **Skarmory** — Flying attacker, A tier #9 as Mega Skarmory (Mega) — needs Drill Peck (Elite TM/legacy) _(Mega Raids, Mega Skarmory in Mega Raids)_
-- **Glalie** — Ice attacker, A tier #15 as Mega Glalie (Mega) — needs Ice Beam (Elite TM/legacy) _(Mega Glalie in Mega Raids (starts 2026-12-23))_
+- **Pikachu** — Electric attacker, SS tier #3 as Mega Raichu Y (Mega) _(New Year's 2027 (starts 2026-12-29))_
+- **Glalie** — Ice attacker, A tier #15 as Mega Glalie (Mega) — needs Ice Beam (Elite TM/legacy) _(Mega Glalie in Mega Raids, Mega Raids)_
+- **Falinks** — Fighting attacker, A tier #10 as Mega Falinks (Mega) — needs Brick Break (Elite TM/legacy) _(Mega Falinks in Mega Raids (starts 2026-12-30))_
 
-**Trash:** Growlithe (Hisuian), Golem (Alolan), Marowak (Alolan), Mewtwo (Armored), Sudowoodo, Shadow Stantler, Shadow Cacnea, Bronzor, Helioptile, Dedenne, Wooloo
+**Trash:** Jigglypuff, Hoothoot, Sudowoodo, Shadow Stantler, Shadow Cacnea, Tornadus (Therian), Dedenne, Wooloo
 
-## Eggs — 34 keep · 6 keep one · 32 trash
+## Eggs — 38 keep · 8 keep one · 36 trash
 
 **Keep**
 
@@ -84,15 +77,19 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Dratini** — Great League #94 as Dragonair; Master League #76 as Dragonite; Dragon attacker, S tier #7 as Mega Dragonite (Mega) — needs Outrage (Elite TM/legacy); Normal attacker, A tier #18 as Mega Dragonite (Mega) _(10 km, Daydream Destinations)_
 - **Cyndaquil** — Ultra League #33 as Typhlosion — needs Blast Burn (Elite TM/legacy) _(1 km)_
 - **Totodile** — Great League #42 as Feraligatr — needs Hydro Cannon (Elite TM/legacy); Ultra League #11 as Feraligatr — needs Hydro Cannon (Elite TM/legacy) _(1 km)_
+- **Cleffa** — Great League #7 as Clefable; Ultra League #3 as Clefable; Fairy attacker, S tier #6 as Mega Clefable (Mega) — needs Moonblast (Elite TM/legacy); Normal attacker, A tier #22 as Mega Clefable (Mega) _(New Year's 2027 (starts 2026-12-29))_
+- **Togepi** — Ultra League #83 as Togekiss — needs Aura Sphere (Elite TM/legacy); Master League #64 as Togekiss — needs Aura Sphere (Elite TM/legacy); Fairy attacker, A tier #17 as Togekiss _(New Year's 2027 (starts 2026-12-29))_
 - **Corsola (Galarian)** — Great League #11 as Corsola (Galarian) _(7 km, Daydream Destinations)_
-- **Elekid** — Electric attacker, A tier #23 as Electivire _(2 km, Daydream Destinations)_
+- **Elekid** — Electric attacker, A tier #23 as Electivire _(2 km, Daydream Destinations, New Year's 2027 (starts 2026-12-29))_
 - **Mudkip** — Great League #72 as Swampert — needs Hydro Cannon (Elite TM/legacy); Ultra League #49 as Swampert — needs Hydro Cannon (Elite TM/legacy); Master League #91 as Swampert — needs Hydro Cannon (Elite TM/legacy); Water attacker, SS tier #3 as Mega Swampert (Mega); Ground attacker, A tier #10 as Mega Swampert (Mega) _(1 km)_
-- **Azurill** — Great League #39 as Azumarill _(2 km, Daydream Destinations)_
+- **Azurill** — Great League #39 as Azumarill _(2 km, Daydream Destinations, New Year's 2027 (starts 2026-12-29))_
 - **Sableye** — Great League #43 as Sableye _(5 km)_
 - **Swablu** — Great League #8 as Altaria — needs Moonblast (Elite TM/legacy) _(2 km, Daydream Destinations)_
 - **Piplup** — Great League #33 as Empoleon — needs Hydro Cannon (Elite TM/legacy); Ultra League #13 as Empoleon — needs Hydro Cannon (Elite TM/legacy) _(1 km)_
+- **Budew** — Poison attacker, A tier #11 as Roserade; Grass attacker, A tier #20 as Roserade _(New Year's 2027 (starts 2026-12-29))_
 - **Gible** — Master League #38 as Garchomp — needs Earth Power (Elite TM/legacy); Ground attacker, SS tier #2 as Mega Garchomp (Mega); Dragon attacker, SS tier #3 as Mega Garchomp (Mega) _(10 km, Daydream Destinations)_
-- **Munchlax** — Ultra League #21 as Snorlax; Master League #99 as Snorlax _(5 km, Daydream Destinations)_
+- **Munchlax** — Ultra League #21 as Snorlax; Master League #99 as Snorlax _(5 km, New Year's 2027 (starts 2026-12-29), Daydream Destinations)_
+- **Mantyke** — Great League #49 as Mantine _(New Year's 2027 (starts 2026-12-29))_
 - **Oshawott** — Ultra League #79 as Samurott — needs Hydro Cannon (Elite TM/legacy) _(1 km)_
 - **Darumaka (Galarian)** — Ice attacker, A tier #17 as Galarian Standard Mode Darmanitan _(7 km, Daydream Destinations)_
 - **Stunfisk (Galarian)** — Great League #30 as Stunfisk (Galarian); Ultra League #82 as Stunfisk (Galarian) _(7 km, Daydream Destinations)_
@@ -118,14 +115,16 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 
 - **Bulbasaur** — Grass attacker, S tier #4 as Mega Venusaur (Mega) _(1 km)_
 - **Charmander** — Fire attacker, SS tier #3 as Mega Charizard Y (Mega); Flying attacker, A tier #10 as Mega Charizard Y (Mega) _(1 km)_
-- **Treecko** — Grass attacker, SS tier #1 as Mega Sceptile (Mega); Bug attacker, A tier #18 as Mega Sceptile (Mega); Dragon attacker, A tier #29 as Mega Sceptile (Mega) _(1 km)_
+- **Pichu** — Electric attacker, SS tier #3 as Mega Raichu Y (Mega) _(New Year's 2027 (starts 2026-12-29))_
+- **Treecko** — see Wild _(1 km)_
 - **Torchic** — Fire attacker, SS tier #2 as Mega Blaziken (Mega); Fighting attacker, SS tier #3 as Mega Blaziken (Mega); Flying attacker, A tier #22 as Mega Blaziken (Mega) _(1 km)_
+- **Riolu** — Fighting attacker, SS tier #2 as Mega Lucario (Mega); Steel attacker, S tier #4 as Mega Lucario (Mega) _(New Year's 2027 (starts 2026-12-29))_
 - **Chespin** — Grass attacker, S tier #2 as Mega Chesnaught (Mega) — needs Seed Bomb (Elite TM/legacy) _(1 km)_
 - **Fennekin** — Fire attacker, SS tier #1 as Mega Delphox (Mega); Normal attacker, S tier #2 as Mega Delphox (Mega); Psychic attacker, A tier #9 as Mega Delphox (Mega) _(1 km)_
 
-**Trash:** Diglett (Alolan), Meowth (Galarian), Growlithe (Hisuian), Geodude (Alolan), Slowpoke (Galarian), Lickitung, Chikorita, Sneasel (Hisuian), Tyrogue, Magby, Zigzagoon (Galarian), Turtwig, Chimchar, Chingling, Happiny, Snivy, Tepig, Basculin, Sandile, Druddigon, Pancham, Salandit, Drampa, Yamper, Toxel, Snom, Indeedee (Male), Indeedee (Female), Charcadet, Maschiff, Shroodle, Flittle
+**Trash:** Diglett (Alolan), Meowth (Galarian), Growlithe (Hisuian), Geodude (Alolan), Slowpoke (Galarian), Lickitung, Chikorita, Igglybuff, Sneasel (Hisuian), Tyrogue, Smoochum, Magby, Zigzagoon (Galarian), Wynaut, Turtwig, Chimchar, Chingling, Bonsly, Happiny, Snivy, Tepig, Basculin, Sandile, Druddigon, Pancham, Salandit, Drampa, Yamper, Toxel, Snom, Indeedee (Male), Indeedee (Female), Charcadet, Maschiff, Shroodle, Flittle
 
-## Research — 50 keep · 12 keep one · 99 trash
+## Research — 52 keep · 13 keep one · 102 trash
 
 **Keep**
 
@@ -133,7 +132,8 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Spearow** — Great League #28 as Fearow _(Field Research)_
 - **Clefairy** — Great League #7 as Clefable; Ultra League #3 as Clefable; Fairy attacker, S tier #6 as Mega Clefable (Mega) — needs Moonblast (Elite TM/legacy); Normal attacker, A tier #22 as Mega Clefable (Mega) _(Field Research)_
 - **Vulpix** — see Eggs _(Field Research)_
-- **Magneton** — see Raids _(Field Research)_
+- **Vulpix (Alolan)** — Great League #80 as Ninetales (Alolan) — needs Chilling Water (Elite TM/legacy); Ultra League #28 as Ninetales (Alolan) — needs Chilling Water (Elite TM/legacy) _(Field Research)_
+- **Magneton** — Electric attacker, A tier #27 as Magnezone _(Field Research)_
 - **Voltorb (Hisuian)** — Great League #41 as Electrode (Hisuian) _(Field Research)_
 - **Seaking** — Ultra League #66 as Seaking — needs Drill Run + Icy Wind (Elite TM/legacy) _(Field Research)_
 - **Electabuzz** — Electric attacker, A tier #23 as Electivire _(Field Research)_
@@ -147,7 +147,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Marill** — Great League #39 as Azumarill _(Field Research)_
 - **Dunsparce** — Great League #34 as Dunsparce _(Field Research)_
 - **Teddiursa** — Master League #13 as Ursaluna — needs High Horsepower (Elite TM/legacy) _(Field Research)_
-- **Swinub** — Ice attacker, A tier #16 as Mamoswine _(Winter Holiday 2026 (starts 2026-12-22), Field Research)_
+- **Swinub** — Ice attacker, A tier #16 as Mamoswine _(Field Research)_
 - **Piloswine** — Ice attacker, A tier #16 as Mamoswine _(Field Research)_
 - **Larvitar** — Master League #77 as Tyranitar; Dark attacker, SS tier #2 as Mega Tyranitar (Mega); Rock attacker, S tier #3 as Mega Tyranitar (Mega) _(Field Research)_
 - **Swablu** — see Eggs _(Field Research)_
@@ -164,6 +164,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Hippopotas** — Great League #55 as Hippowdon; Ultra League #91 as Hippowdon; Master League #96 as Hippowdon _(Field Research)_
 - **Oshawott** — see Eggs _(Field Research)_
 - **Roggenrola** — Rock attacker, A tier #14 as Gigalith; Normal attacker, A tier #19 as Gigalith _(Field Research)_
+- **Darumaka (Galarian)** — see Eggs _(Field Research)_
 - **Frillish** — Great League #22 as Jellicent; Ultra League #20 as Jellicent _(Field Research)_
 - **Axew** — Dragon attacker, A tier #24 as Haxorus _(Field Research)_
 - **Stunfisk (Galarian)** — see Eggs _(Field Research)_
@@ -178,7 +179,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Pikipek** — Ultra League #54 as Toucannon — needs Beak Blast (Elite TM/legacy); Flying attacker, A tier #20 as Toucannon _(Field Research)_
 - **Dewpider** — Great League #32 as Araquanid _(Field Research)_
 - **Wimpod** — Ultra League #93 as Golisopod; Master League #87 as Golisopod _(Field Research)_
-- **Cetoddle** — Ice attacker, A tier #25 as Cetitan _(Winter Holiday 2026 (starts 2026-12-22))_
+- **Cetoddle** — Ice attacker, A tier #25 as Cetitan _(Field Research)_
 
 **Keep one** — for Mega Evolution only: keep your single best (high Attack IV), trash the rest
 
@@ -188,6 +189,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Scyther** — Bug attacker, S tier #6 as Mega Scizor (Mega) _(Field Research)_
 - **Aerodactyl** — Rock attacker, S tier #7 as Mega Aerodactyl (Mega); Dark attacker, A tier #23 as Mega Aerodactyl (Mega) _(Field Research)_
 - **Houndour** — Dark attacker, SS tier #6 as Mega Houndoom (Mega) — needs Dark Pulse (Elite TM/legacy); Fire attacker, A tier #28 as Mega Houndoom (Mega) _(Field Research)_
+- **Treecko** — see Wild _(Treecko Community Day Classic (starts 2027-01-02))_
 - **Ralts** — Fairy attacker, SS tier #1 as Mega Gardevoir (Mega); Fighting attacker, S tier #6 as Mega Gallade (Mega); Ice attacker, S tier #8 as Mega Gardevoir (Mega); Psychic attacker, A tier #6 as Mega Gardevoir (Mega); Grass attacker, A tier #17 as Mega Gallade (Mega); Ghost attacker, A tier #24 as Mega Gardevoir (Mega) _(Field Research)_
 - **Shuppet** — Ghost attacker, S tier #8 as Mega Banette (Mega) _(Field Research)_
 - **Snorunt** — Ice attacker, A tier #15 as Mega Glalie (Mega) — needs Ice Beam (Elite TM/legacy) _(Field Research)_
@@ -195,7 +197,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - **Staravia** — Flying attacker, S tier #5 as Mega Staraptor (Mega); Normal attacker, S tier #7 as Mega Staraptor (Mega) _(Field Research)_
 - **Snover** — Ice attacker, A tier #14 as Mega Abomasnow (Mega) _(Field Research)_
 
-**Trash:** Sandshrew, Jigglypuff, Diglett (Alolan), Diglett, Meowth, Psyduck, Growlithe (Hisuian), Growlithe, Poliwag, Rapidash, Slowpoke (Galarian), Slowpoke, Doduo, Drowzee, Voltorb, Exeggutor (Alolan), Marowak (Alolan), Lickitung, Magmar, Vaporeon, Jolteon, Flareon, Omanyte, Kabuto, Ledian, Ariados, Natu, Sudowoodo, Yanma, Sneasel, Remoraid, Octillery, Delibird, Stantler, Zigzagoon (Galarian), Lombre, Nuzleaf, Taillow, Wingull, Nincada, Makuhita, Mawile, Aron, Wailmer, Grumpig, Spinda, Trapinch, Vibrava, Cacturne, Barboach, Baltoy, Anorith, Clamperl, Bidoof, Luxio, Shieldon, Combee, Glameow, Stunky, Croagunk, Snivy, Tepig, Lillipup, Herdier, Liepard, Pidove, Tranquill, Zebstrika, Woobat, Audino, Cottonee, Darumaka, Tirtouga, Archen, Trubbish, Minccino, Ducklett, Vanillite, Emolga, Ferroseed, Eelektrik, Elgyem, Litleo, Espurr, Binacle, Clauncher, Dedenne, Yungoos, Cutiefly, Stufful, Skwovet, Blipbug, Wooloo, Yamper, Lechonk, Tarountula, Fidough, Smoliv, Nacli
+**Trash:** Sandshrew (Alolan), Sandshrew, Jigglypuff, Diglett (Alolan), Diglett, Meowth, Psyduck, Growlithe (Hisuian), Growlithe, Poliwag, Rapidash, Slowpoke (Galarian), Slowpoke, Doduo, Drowzee, Voltorb, Exeggutor (Alolan), Marowak (Alolan), Lickitung, Mr. Mime (Galarian), Magmar, Vaporeon, Jolteon, Flareon, Omanyte, Kabuto, Ledian, Ariados, Natu, Sudowoodo, Yanma, Sneasel, Remoraid, Octillery, Delibird, Stantler, Zigzagoon (Galarian), Lombre, Nuzleaf, Taillow, Wingull, Nincada, Makuhita, Mawile, Aron, Wailmer, Grumpig, Spinda, Trapinch, Vibrava, Cacturne, Barboach, Baltoy, Anorith, Clamperl, Bidoof, Luxio, Shieldon, Combee, Glameow, Stunky, Croagunk, Snivy, Tepig, Lillipup, Herdier, Liepard, Pidove, Tranquill, Zebstrika, Woobat, Audino, Cottonee, Darumaka, Tirtouga, Archen, Trubbish, Minccino, Ducklett, Vanillite, Emolga, Ferroseed, Eelektrik, Elgyem, Cubchoo, Litleo, Espurr, Binacle, Clauncher, Dedenne, Yungoos, Cutiefly, Stufful, Skwovet, Blipbug, Wooloo, Yamper, Lechonk, Tarountula, Fidough, Smoliv, Nacli
 
 ## Team Rocket — 50 keep · 0 keep one · 40 trash
 
@@ -259,8 +261,8 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Squirtle — best PvP: Ultra League #102; best PvE: water B tier #33
 - Shadow Weedle — best PvP: Great League #572; best PvE: poison C tier #47
 - Shadow Rattata (Alolan) — best PvP: Great League #731; not a top-50 attacker of any type
-- Sandshrew — best PvP: Ultra League #300; not a top-50 attacker of any type
 - Sandshrew (Alolan) — best PvP: Ultra League #181; not a top-50 attacker of any type
+- Sandshrew — best PvP: Ultra League #300; not a top-50 attacker of any type
 - Shadow Sandshrew (Alolan) — best PvP: Ultra League #178; not a top-50 attacker of any type
 - Shadow Nidorina — best PvP: Ultra League #157; best PvE: ground B tier #38
 - Shadow Nidorino — best PvP: Ultra League #220; best PvE: poison B tier #33
@@ -277,7 +279,6 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Tentacool — best PvP: Ultra League #114; not a top-50 attacker of any type
 - Geodude (Alolan) — best PvP: Master League #287; best PvE: electric B tier #42
 - Shadow Graveler — best PvP: Master League #394; best PvE: ground B tier #23
-- Golem (Alolan) — best PvP: Master League #287; best PvE: electric B tier #42
 - Shadow Ponyta — best PvP: Ultra League #134; not a top-50 attacker of any type
 - Rapidash — best PvP: Ultra League #141; not a top-50 attacker of any type
 - Slowpoke (Galarian) — best PvP: Master League #358; best PvE: poison B tier #40
@@ -293,6 +294,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Hitmonlee — best PvP: Ultra League #309; not a top-50 attacker of any type
 - Shadow Hitmonchan — best PvP: Ultra League #617; not a top-50 attacker of any type
 - Lickitung — best PvP: Ultra League #132; not a top-50 attacker of any type
+- Mr. Mime (Galarian) — best PvP: Master League #302; best PvE: ice B tier #37
 - Magmar — best PvP: Master League #288; not a top-50 attacker of any type
 - Vaporeon — best PvP: Master League #225; not a top-50 attacker of any type
 - Jolteon — best PvP: Master League #360; best PvE: electric B tier #44
@@ -300,11 +302,12 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Omanyte — best PvP: Master League #338; not a top-50 attacker of any type
 - Kabuto — best PvP: Ultra League #479; not a top-50 attacker of any type
 - Shadow Kabuto — best PvP: Ultra League #513; not a top-50 attacker of any type
-- Mewtwo (Armored) — best PvP: Master League #139; not a top-50 attacker of any type
 - Chikorita — best PvP: Ultra League #261; not a top-50 attacker of any type
+- Hoothoot — best PvP: Great League #299; not a top-50 attacker of any type
 - Shadow Hoothoot — best PvP: Great League #571; not a top-50 attacker of any type
 - Ledian — best PvP: Great League #267; not a top-50 attacker of any type
 - Ariados — best PvP: Great League #377; not a top-50 attacker of any type
+- Igglybuff — best PvP: Great League #130; not a top-50 attacker of any type
 - Natu — best PvP: Ultra League #434; not a top-50 attacker of any type
 - Sudowoodo — best PvP: Great League #424; not a top-50 attacker of any type
 - Yanma — best PvP: Master League #401; best PvE: bug B tier #24
@@ -321,6 +324,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Stantler — best PvP: Ultra League #838; not a top-50 attacker of any type
 - Tyrogue — best PvP: Ultra League #388; not a top-50 attacker of any type
 - Shadow Hitmontop — best PvP: Ultra League #446; not a top-50 attacker of any type
+- Smoochum — best PvP: Ultra League #700; best PvE: ice B tier #44
 - Magby — best PvP: Master League #288; not a top-50 attacker of any type
 - Shadow Poochyena — best PvP: Great League #298; not a top-50 attacker of any type
 - Zigzagoon (Galarian) — best PvP: Master League #369; not a top-50 attacker of any type
@@ -335,6 +339,8 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Makuhita — best PvP: Master League #224; best PvE: fighting B tier #20
 - Mawile — best PvP: Great League #182; not a top-50 attacker of any type
 - Aron — best PvP: Master League #161; best PvE: steel B tier #21
+- Plusle — best PvP: Great League #1060; not a top-50 attacker of any type
+- Minun — best PvP: Great League #911; not a top-50 attacker of any type
 - Shadow Carvanha — best PvP: Ultra League #669; not a top-50 attacker of any type
 - Wailmer — best PvP: Ultra League #267; not a top-50 attacker of any type
 - Grumpig — best PvP: Great League #102; not a top-50 attacker of any type
@@ -351,6 +357,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Shadow Claydol — best PvP: Great League #382; not a top-50 attacker of any type
 - Anorith — best PvP: Master League #318; not a top-50 attacker of any type
 - Shadow Anorith — best PvP: Master League #285; best PvE: rock B tier #47
+- Wynaut — best PvP: Great League #196; not a top-50 attacker of any type
 - Clamperl — best PvP: Ultra League #589; not a top-50 attacker of any type
 - Turtwig — best PvP: Master League #173; best PvE: grass B tier #39
 - Chimchar — best PvP: Ultra League #652; best PvE: fire B tier #46
@@ -362,7 +369,7 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Glameow — best PvP: Great League #748; not a top-50 attacker of any type
 - Chingling — best PvP: Ultra League #435; not a top-50 attacker of any type
 - Stunky — best PvP: Ultra League #190; best PvE: poison B tier #41
-- Bronzor — best PvP: Ultra League #175; not a top-50 attacker of any type
+- Bonsly — best PvP: Great League #424; not a top-50 attacker of any type
 - Happiny — best PvP: Master League #405; not a top-50 attacker of any type
 - Croagunk — best PvP: Ultra League #314; best PvE: poison B tier #32
 - Snivy — best PvP: Ultra League #369; not a top-50 attacker of any type
@@ -390,15 +397,15 @@ Tiers are for the best evolution, per attacking type (Pokemon GO Hub). Raid = ra
 - Ferroseed — best PvP: Ultra League #342; not a top-50 attacker of any type
 - Eelektrik — best PvP: Great League #135; not a top-50 attacker of any type
 - Elgyem — best PvP: Ultra League #661; not a top-50 attacker of any type
-- Cryogonal — best PvP: Master League #274; best PvE: ice C tier #50
+- Cubchoo — best PvP: Master League #211; best PvE: fairy C tier #47
 - Druddigon — best PvP: Master League #374; not a top-50 attacker of any type
+- Tornadus (Therian) — best PvP: Master League #280; best PvE: flying B tier #27
 - Litleo — best PvP: Ultra League #295; not a top-50 attacker of any type
 - Pancham — best PvP: Master League #195; not a top-50 attacker of any type
 - Shadow Pancham — best PvP: Ultra League #167; best PvE: dark B tier #49
 - Espurr — best PvP: Ultra League #702; not a top-50 attacker of any type
 - Binacle — best PvP: Master League #304; not a top-50 attacker of any type
 - Clauncher — best PvP: Ultra League #763; best PvE: water B tier #36
-- Helioptile — best PvP: Ultra League #662; not a top-50 attacker of any type
 - Shadow Helioptile — best PvP: Ultra League #712; best PvE: electric B tier #41
 - Dedenne — best PvP: Great League #351; not a top-50 attacker of any type
 - Shadow Phantump — best PvP: Ultra League #144; best PvE: ghost B tier #36
